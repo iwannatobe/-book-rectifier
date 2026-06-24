@@ -1,0 +1,171 @@
+#:kivy 2.3.0
+#:import dp kivy.metrics.dp
+#:import sp kivy.metrics.sp
+
+# ============ AppButton 通用扁平按钮（带按压变暗）============
+# 必须在 home.kv 里注册，因为 distill_tab.kv 等会引用
+<AppButton>:
+    background_normal: ""
+    background_down: ""
+    background_color: 0, 0, 0, 0
+    color: 1, 1, 1, 1
+    font_size: sp(14)
+    bold: False
+    canvas.before:
+        Color:
+            rgba: self.pressed_color if self.state == 'down' else self.normal_color
+        RoundedRectangle:
+            pos: self.pos
+            size: self.size
+            radius: [dp(8)]
+
+<HomeScreen>:
+    name: "home"
+    canvas.before:
+        Color:
+            rgba: root.bg_color
+        Rectangle:
+            pos: self.pos
+            size: self.size
+
+    BoxLayout:
+        orientation: "vertical"
+
+        # ============ 顶部品牌区 ============
+        BoxLayout:
+            size_hint_y: None
+            height: dp(72)
+            padding: dp(20), dp(10)
+            spacing: dp(12)
+            canvas.before:
+                Color:
+                    rgba: root.card_bg
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+                Color:
+                    rgba: root.border_color
+                Rectangle:
+                    pos: self.x, self.y
+                    size: self.width, dp(1)
+
+            Label:
+                text: "[蒸]"
+                font_size: sp(28)
+                size_hint_x: None
+                width: dp(40)
+
+            BoxLayout:
+                orientation: "vertical"
+                spacing: dp(2)
+
+                Label:
+                    text: "知识蒸馏器"
+                    font_size: sp(18)
+                    bold: True
+                    color: root.text_color
+                    halign: "left"
+                    valign: "bottom"
+                    text_size: self.size
+
+                Label:
+                    text: "把一本书压缩到 1/5~1/10"
+                    font_size: sp(11)
+                    color: root.text_dim
+                    halign: "left"
+                    valign: "top"
+                    text_size: self.size
+
+        # ============ 中间：3 个 tab 切换 ============
+        ScreenManager:
+            id: panel_sm
+
+            DistillTab:
+                name: "distill"
+                manager: root
+
+            LibraryPanel:
+                name: "library"
+                manager: root
+
+            SettingsScreen:
+                name: "settings"
+
+        # ============ 底部 Tab Bar ============
+        BoxLayout:
+            size_hint_y: None
+            height: dp(64)
+            padding: dp(4), dp(4)
+            spacing: dp(2)
+            canvas.before:
+                Color:
+                    rgba: root.card_bg
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+                Color:
+                    rgba: root.border_color
+                Rectangle:
+                    pos: self.x, self.top - dp(1)
+                    size: self.width, dp(1)
+
+            TabButton:
+                icon_text: "[蒸]"
+                label_text: "蒸馏"
+                tab_index: 0
+                is_active: root.current_tab == 0
+                active_color: root.primary_color
+                inactive_color: root.text_faint
+                home_screen: root
+                on_release: self.switch_to(self.home_screen)
+
+            TabButton:
+                icon_text: "[书]"
+                label_text: "阅读"
+                tab_index: 1
+                is_active: root.current_tab == 1
+                active_color: root.primary_color
+                inactive_color: root.text_faint
+                home_screen: root
+                on_release: self.switch_to(self.home_screen)
+
+            TabButton:
+                icon_text: "[设]"
+                label_text: "设置"
+                tab_index: 2
+                is_active: root.current_tab == 2
+                active_color: root.primary_color
+                inactive_color: root.text_faint
+                home_screen: root
+                on_release: self.switch_to(self.home_screen)
+
+# ============== Tab Button 样式 ==============
+<TabButton>:
+    orientation: "vertical"
+    padding: 0, dp(4)
+    spacing: dp(2)
+
+    canvas.before:
+        # 选中时顶部有高亮线
+        Color:
+            rgba: (self.active_color if self.is_active else (0, 0, 0, 0))
+        Rectangle:
+            pos: self.x + self.width * 0.25, self.top - dp(3)
+            size: self.width * 0.5, dp(3)
+
+    Label:
+        text: root.icon_text
+        font_size: sp(22)
+        color: root.active_color if root.is_active else root.inactive_color
+        halign: "center"
+        valign: "bottom"
+        text_size: self.size
+
+    Label:
+        text: root.label_text
+        font_size: sp(11)
+        bold: root.is_active
+        color: root.active_color if root.is_active else root.inactive_color
+        halign: "center"
+        valign: "top"
+        text_size: self.size

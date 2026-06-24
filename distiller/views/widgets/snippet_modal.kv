@@ -1,0 +1,90 @@
+#:kivy 2.3.0
+#:import dp kivy.metrics.dp
+#:import sp kivy.metrics.sp
+
+<SnippetModal>:
+    size_hint: 0.92, 0.78
+    pos_hint: {"center_x": 0.5, "center_y": 0.5}
+    auto_dismiss: True
+    background_color: 0, 0, 0, 0.5
+    background: ""
+
+    BoxLayout:
+        orientation: "vertical"
+        canvas.before:
+            Color:
+                rgba: root.modal_bg
+            RoundedRectangle:
+                pos: self.pos
+                size: self.size
+                radius: [dp(14)]
+        padding: dp(20)
+        spacing: dp(12)
+
+        # 标题栏：左标题 + 右关闭按钮
+        BoxLayout:
+            size_hint_y: None
+            height: dp(48)
+            spacing: dp(8)
+            padding: 0, dp(2)
+
+            Label:
+                text: "原文片段"
+                font_size: sp(18)
+                bold: True
+                color: root.modal_title_color
+                halign: "left"
+                valign: "middle"
+                text_size: self.size
+
+            Button:
+                text: "X"
+                size_hint_x: None
+                size_hint_y: None
+                width: dp(48)
+                height: dp(40)
+                font_size: sp(22)
+                bold: True
+                background_normal: ""
+                background_color: [0.85, 0.45, 0.30, 1]
+                background_down: ""
+                color: 1, 1, 1, 1
+                on_release: root.on_x_clicked()
+
+        # 章节 + 段落范围
+        Label:
+            text: root.snippet_subtitle_text
+            font_size: sp(12)
+            color: root.meta_color
+            size_hint_y: None
+            height: dp(22)
+            halign: "left"
+            valign: "middle"
+            text_size: self.size
+
+        Widget:
+            size_hint_y: None
+            height: dp(1)
+            canvas:
+                Color:
+                    rgba: root.divider_color
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+
+        # 原文正文（占满剩余空间）
+        ScrollView:
+            do_scroll_x: False
+            bar_width: dp(3)
+            bar_color: root.meta_color
+
+            Label:
+                text: root.snippet_body_text
+                font_size: sp(root.font_size)
+                color: root.text_color
+                text_size: self.width, None
+                size_hint_y: None
+                height: self.texture_size[1] + dp(16)
+                halign: "left"
+                valign: "top"
+                markup: True

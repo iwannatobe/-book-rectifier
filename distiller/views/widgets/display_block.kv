@@ -1,0 +1,52 @@
+#:kivy 2.3.0
+#:import dp kivy.metrics.dp
+#:import sp kivy.metrics.sp
+
+# 5 种 kind 共享一个 widget，通过 properties 切换样式
+<DisplayBlockView>:
+    orientation: "vertical"
+    padding: 0, self.v_padding
+    size_hint_y: None
+    height: self.minimum_height
+
+    canvas.before:
+        # 锚点块左侧色条
+        Color:
+            rgba: root.accent_strip_color if root.kind == "anchor" else (0, 0, 0, 0)
+        Rectangle:
+            pos: self.x + dp(4), self.y + dp(2)
+            size: dp(3), self.height - dp(4)
+        # 块背景
+        Color:
+            rgba: root.bg_color
+        Rectangle:
+            pos: self.pos
+            size: self.size
+
+    BoxLayout:
+        orientation: "horizontal"
+        padding: root.h_padding, 0
+        size_hint_y: None
+        height: self.minimum_height
+
+        Label:
+            id: content_label
+            text: root.display_text
+            font_size: root.font_size
+            color: root.text_color
+            text_size: self.width, None
+            size_hint_y: None
+            height: self.texture_size[1] + dp(2)
+            halign: root.halign
+            valign: "top"
+            markup: True
+            shorten: False
+
+        Label:
+            text: " ›" if root.show_arrow else ""
+            font_size: sp(18)
+            color: root.accent_strip_color if root.show_arrow else (0, 0, 0, 0)
+            size_hint_x: None
+            width: dp(20) if root.show_arrow else 0
+            halign: "right"
+            valign: "middle"

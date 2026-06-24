@@ -1,0 +1,149 @@
+#:kivy 2.3.0
+#:import dp kivy.metrics.dp
+#:import sp kivy.metrics.sp
+
+<ProcessingScreen>:
+    name: "processing"
+
+    BoxLayout:
+        orientation: "vertical"
+        padding: dp(20)
+        spacing: dp(10)
+
+        # 顶部
+        BoxLayout:
+            size_hint_y: None
+            height: dp(48)
+
+            Button:
+                text: "← 返回"
+                size_hint_x: None
+                width: dp(80)
+                font_size: sp(13)
+                background_normal: ""
+                background_color: 0.85, 0.85, 0.85, 1
+                color: 0.1, 0.1, 0.1, 1
+                on_release: root.goto_home()
+                disabled: root.is_processing
+
+            Label:
+                text: "处理"
+                font_size: sp(18)
+                bold: True
+                color: 0.1, 0.1, 0.1, 1
+                halign: "left"
+                text_size: self.size
+
+        # 书籍信息
+        Label:
+            text: root.book_title
+            font_size: sp(20)
+            bold: True
+            size_hint_y: None
+            height: dp(32)
+            color: 0.1, 0.1, 0.1, 1
+            halign: "left"
+            text_size: self.size
+            shorten: True
+
+        Label:
+            text: root.book_info
+            font_size: sp(12)
+            color: 0.5, 0.5, 0.5, 1
+            size_hint_y: None
+            height: dp(20)
+            halign: "left"
+            text_size: self.size
+
+        # 费用预估
+        BoxLayout:
+            size_hint_y: None
+            height: dp(64)
+            padding: dp(12)
+            canvas.before:
+                Color:
+                    rgba: 0.90, 0.95, 1.0, 1
+                RoundedRectangle:
+                    pos: self.pos
+                    size: self.size
+                    radius: [dp(8)]
+
+            Label:
+                text: root.cost_estimate
+                font_size: sp(13)
+                color: 0.1, 0.3, 0.6, 1
+                halign: "left"
+                valign: "middle"
+                text_size: self.size
+
+        # 章节列表
+        Label:
+            text: "章节预览"
+            font_size: sp(14)
+            bold: True
+            color: 0.2, 0.2, 0.2, 1
+            size_hint_y: None
+            height: dp(24)
+            halign: "left"
+            text_size: self.size
+
+        RecycleView:
+            id: chapter_rv
+            viewclass: "Label"
+            data: root.chapter_data
+            size_hint_y: None
+            height: dp(240)
+            bar_width: dp(3)
+            bar_color: 0.6, 0.6, 0.6, 1
+
+            RecycleBoxLayout:
+                default_size_hint: 1, None
+                default_size: 0, dp(40)
+                orientation: "vertical"
+                spacing: dp(2)
+
+        # 进度
+        BoxLayout:
+            size_hint_y: None
+            height: dp(48)
+            spacing: dp(8)
+
+            ProgressBar:
+                id: progress
+                value: root.progress_value
+                max: root.progress_max
+                size_hint_y: None
+                height: dp(8)
+                pos_hint: {"center_y": 0.5}
+
+            Label:
+                text: root.progress_text
+                size_hint_x: None
+                width: dp(80)
+                font_size: sp(12)
+                color: 0.4, 0.4, 0.4, 1
+                halign: "right"
+                text_size: self.size
+
+        Label:
+            text: root.status_text
+            font_size: sp(12)
+            color: 0.4, 0.4, 0.4, 1
+            size_hint_y: None
+            height: dp(24)
+            halign: "center"
+            text_size: self.size
+
+        Widget:
+            size_hint_y: 0.3
+
+        Button:
+            text: "开始提炼" if not root.is_processing else "提炼中..."
+            font_size: sp(16)
+            size_hint_y: None
+            height: dp(52)
+            background_normal: ""
+            background_color: (0.20, 0.45, 0.85, 1) if not root.is_processing else (0.6, 0.6, 0.6, 1)
+            color: 1, 1, 1, 1
+            disabled: root.is_processing
+            on_release: root.on_start_click()

@@ -1,0 +1,204 @@
+#:kivy 2.3.0
+#:import dp kivy.metrics.dp
+#:import sp kivy.metrics.sp
+
+<ReadingScreen>:
+    name: "reading"
+
+    canvas.before:
+        Color:
+            rgba: root.bg_color
+        Rectangle:
+            pos: self.pos
+            size: self.size
+
+    BoxLayout:
+        orientation: "vertical"
+
+        # 顶栏
+        BoxLayout:
+            size_hint_y: None
+            height: dp(52)
+            padding: dp(4), 0
+            spacing: dp(2)
+            canvas.before:
+                Color:
+                    rgba: root.topbar_color
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+
+            Button:
+                text: "<"
+                font_size: sp(20)
+                size_hint_x: None
+                width: dp(44)
+                background_normal: ""
+                background_color: root.btn_bg
+                color: root.btn_color
+                on_release: root.on_back()
+
+            Label:
+                text: root.chapter_title
+                font_size: sp(15)
+                bold: True
+                color: root.text_color
+                shorten: True
+                shorten_from: "right"
+                text_size: self.size
+                halign: "center"
+                valign: "middle"
+
+            Button:
+                text: "≡"
+                font_size: sp(22)
+                size_hint_x: None
+                width: dp(44)
+                background_normal: ""
+                background_color: root.btn_bg
+                color: root.btn_color
+                on_release: root.toggle_drawer()
+
+            Button:
+                text: "A-"
+                font_size: sp(15)
+                size_hint_x: None
+                width: dp(44)
+                background_normal: ""
+                background_color: root.btn_bg
+                color: root.btn_color
+                on_release: root.font_smaller()
+
+            Button:
+                text: "A+"
+                font_size: sp(15)
+                size_hint_x: None
+                width: dp(44)
+                background_normal: ""
+                background_color: root.btn_bg
+                color: root.btn_color
+                on_release: root.font_bigger()
+
+            Button:
+                text: root.theme_icon
+                font_size: sp(18)
+                size_hint_x: None
+                width: dp(44)
+                background_normal: ""
+                background_color: root.btn_bg
+                color: root.btn_color
+                on_release: root.toggle_theme()
+
+        # 章节抽屉（ModalView，独立浮层，不在 BoxLayout 内）
+        # 在 reading_view.py 的 on_enter 中创建并打开
+
+        # 正文区
+        ScrollView:
+            id: scroll_view
+            do_scroll_x: False
+            scroll_type: ["content"]
+            bar_width: dp(3)
+            bar_color: root.meta_color
+
+            BoxLayout:
+                orientation: "vertical"
+                size_hint_y: None
+                height: self.minimum_height
+                padding: dp(16), dp(4), dp(16), dp(8)
+                spacing: dp(2)
+
+                # 章节大标题（仅在有内容时占空间）
+                Label:
+                    text: root.chapter_heading_text
+                    font_size: sp(22)
+                    bold: True
+                    color: root.text_color
+                    size_hint_y: None
+                    height: (self.texture_size[1] + dp(8)) if self.text else 0
+                    text_size: self.width, None
+                    halign: "left"
+                    valign: "top"
+                    markup: True
+                    opacity: 1 if self.text else 0
+
+                # 章节总结
+                Label:
+                    text: root.chapter_summary_text
+                    font_size: sp(13)
+                    italic: True
+                    color: root.summary_color
+                    size_hint_y: None
+                    height: (self.texture_size[1] + dp(4)) if self.text else 0
+                    text_size: self.width, None
+                    halign: "left"
+                    valign: "top"
+                    opacity: 1 if self.text else 0
+
+                # 压缩信息
+                Label:
+                    text: root.chapter_meta_text
+                    font_size: sp(11)
+                    color: root.meta_color
+                    size_hint_y: None
+                    height: (self.texture_size[1] + dp(2)) if self.text else 0
+                    text_size: self.width, None
+                    halign: "left"
+                    opacity: 1 if self.text else 0
+
+                # 块列表（紧跟在标题/元信息之后，最小间隔）
+                BoxLayout:
+                    id: block_container
+                    orientation: "vertical"
+                    size_hint_y: None
+                    height: self.minimum_height
+                    spacing: dp(6)
+                    padding: 0, dp(2)
+
+                # 底部留白
+                Widget:
+                    size_hint_y: None
+                    height: dp(12)
+
+        # 底栏：章节导航
+        BoxLayout:
+            size_hint_y: None
+            height: dp(48)
+            padding: dp(8), 0
+            spacing: dp(8)
+            canvas.before:
+                Color:
+                    rgba: root.topbar_color
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+
+            Button:
+                text: "上一章"
+                font_size: sp(13)
+                background_normal: ""
+                background_color: root.accent_color if not self.disabled else root.meta_color
+                color: 1, 1, 1, 1
+                disabled: root.current_chapter_idx == 0
+                on_release: root.prev_chapter()
+
+            Label:
+                text: root.progress_text
+                font_size: sp(12)
+                color: root.meta_color
+                size_hint_x: 0.4
+                halign: "center"
+                valign: "middle"
+                text_size: self.size
+
+            Button:
+                text: "下一章"
+                font_size: sp(13)
+                background_normal: ""
+                background_color: root.accent_color if not self.disabled else root.meta_color
+                color: 1, 1, 1, 1
+                disabled: root.current_chapter_idx >= root.total_chapters - 1
+                on_release: root.next_chapter()
+
+    # 原文片段弹窗（顶层）
+    SnippetModal:
+        id: snippet_modal

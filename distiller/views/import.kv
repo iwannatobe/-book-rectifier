@@ -1,0 +1,113 @@
+#:kivy 2.3.0
+#:import dp kivy.metrics.dp
+#:import sp kivy.metrics.sp
+
+<ImportScreen>:
+    name: "import"
+
+    BoxLayout:
+        orientation: "vertical"
+        padding: dp(20)
+        spacing: dp(10)
+
+        # 顶部
+        BoxLayout:
+            size_hint_y: None
+            height: dp(48)
+            spacing: dp(8)
+
+            Button:
+                text: "← 返回"
+                size_hint_x: None
+                width: dp(80)
+                font_size: sp(13)
+                background_normal: ""
+                background_color: 0.85, 0.85, 0.85, 1
+                color: 0.1, 0.1, 0.1, 1
+                on_release: root.goto_home()
+
+            Label:
+                text: "导入 EPUB"
+                font_size: sp(18)
+                bold: True
+                color: 0.1, 0.1, 0.1, 1
+                halign: "left"
+                text_size: self.size
+
+        Widget:
+            size_hint_y: None
+            height: dp(20)
+
+        # 状态文本
+        Label:
+            text: root.status_text
+            font_size: sp(13)
+            color: 0.3, 0.3, 0.3, 1
+            size_hint_y: None
+            height: dp(40)
+            halign: "left"
+            valign: "top"
+            text_size: self.size
+            markup: True
+
+        Widget:
+            size_hint_y: None
+            height: dp(8)
+
+        # 路径输入框
+        Label:
+            text: "直接输入路径："
+            font_size: sp(12)
+            color: 0.3, 0.3, 0.3, 1
+            size_hint_y: None
+            height: dp(20)
+            halign: "left"
+            text_size: self.size
+
+        BoxLayout:
+            size_hint_y: None
+            height: dp(44)
+            spacing: dp(4)
+
+            TextInput:
+                id: path_field
+                text: root.path_input
+                hint_text: "例如 F:\\mywork\\epub\\我在大清官场30年.epub"
+                multiline: False
+                font_size: sp(12)
+                on_text: root.path_input = self.text
+
+            Button:
+                text: "打开"
+                size_hint_x: None
+                width: dp(56)
+                font_size: sp(13)
+                background_normal: ""
+                background_color: 0.20, 0.45, 0.85, 1
+                color: 1, 1, 1, 1
+                on_release: root.submit_path()
+
+        Widget:
+            size_hint_y: 0.3
+
+        # 文件选择按钮
+        Button:
+            text: "📁  浏览文件..."
+            font_size: sp(15)
+            size_hint_y: None
+            height: dp(48)
+            background_normal: ""
+            background_color: 0.30, 0.55, 0.85, 1
+            color: 1, 1, 1, 1
+            on_release: root.open_file_picker()
+
+        # 文件夹选择
+        Button:
+            text: "[夹]  浏览文件夹（自动找所有 .epub）"
+            font_size: sp(13)
+            size_hint_y: None
+            height: dp(44)
+            background_normal: ""
+            background_color: 0.40, 0.65, 0.50, 1
+            color: 1, 1, 1, 1
+            on_release: root.open_dir_picker()
