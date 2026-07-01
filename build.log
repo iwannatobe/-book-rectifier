@@ -1,821 +1,0 @@
-# Ensure build layout
-# Create directory /mnt/f/mywork/CurserProject/ReadBookSoon/bin
-# Check configuration tokens
-# Preparing build
-# Check requirements for android
-# Search for Git (git)
-#  -> found at /usr/bin/git
-# Search for Cython (cython)
-#  -> found at /usr/local/bin/cython
-# Search for Java compiler (javac)
-#  -> found at /usr/bin/javac
-# Search for Java keytool (keytool)
-#  -> found at /usr/bin/keytool
-# Install platform
-# Run 'git config --get remote.origin.url' ...
-# Cwd /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/python-for-android
-https://github.com/kivy/python-for-android.git
-# Run 'git branch -vv' ...
-# Cwd /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/python-for-android
-* master 66672a7 [origin/master: gone] init
-# Run '/usr/bin/python3 -m pip install -q --user appdirs colorama>=0.3.3 jinja2 sh>=1.10, <2.0; sys_platform!="win32" build toml packaging' ...
-# Cwd None
-# Apache ANT found at /home/skaven/.buildozer/android/platform/apache-ant-1.9.4
-# Android SDK found at /home/skaven/.buildozer/android/platform/android-sdk
-# Recommended android's NDK version by p4a is: 25b
-# Android NDK found at /home/skaven/.buildozer/android/platform/android-ndk-r25b
-# Installing/updating SDK platform tools if necessary
-# Run '/home/skaven/.buildozer/android/platform/android-sdk/tools/bin/sdkmanager --sdk_root=/home/skaven/.buildozer/android/platform/android-sdk platform-tools' ...
-# Cwd /home/skaven/.buildozer/android/platform/android-sdk
-Loading package information...                                                  Loading local repository...                                                     [                                       ] 3% Loading local repository...        [                                       ] 3% Fetch remote repository...         [=                                      ] 3% Fetch remote repository...         [=                                      ] 4% Fetch remote repository...         [=                                      ] 5% Fetch remote repository...         [==                                     ] 5% Fetch remote repository...         [==                                     ] 6% Fetch remote repository...         [==                                     ] 7% Fetch remote repository...         [===                                    ] 8% Fetch remote repository...         [===                                    ] 8% Computing updates...               [===                                    ] 10% Computing updates...              [=======================================] 100% Computing updates...             
-# Run '/home/skaven/.buildozer/android/platform/android-sdk/tools/bin/sdkmanager --sdk_root=/home/skaven/.buildozer/android/platform/android-sdk --update' ...
-# Cwd /home/skaven/.buildozer/android/platform/android-sdk
-Loading package information...                                                  Loading local repository...                                                     [                                       ] 3% Loading local repository...        [                                       ] 3% Fetch remote repository...         [=                                      ] 3% Fetch remote repository...         [=                                      ] 4% Fetch remote repository...         [=                                      ] 5% Fetch remote repository...         [==                                     ] 5% Fetch remote repository...         [==                                     ] 6% Fetch remote repository...         [==                                     ] 7% Fetch remote repository...         [===                                    ] 8% Fetch remote repository...         [===                                    ] 8% Computing updates...               [===                                    ] 10% Computing updates...              [=======================================] 100% Computing updates...             
-# Updating SDK build tools if necessary
-# Run '/home/skaven/.buildozer/android/platform/android-sdk/tools/bin/sdkmanager --sdk_root=/home/skaven/.buildozer/android/platform/android-sdk --list' ...
-# Cwd /home/skaven/.buildozer/android/platform/android-sdk
-Loading package information...                                                  Loading local repository...                                                     [=========                              ] 25% Loading local repository...       [=========                              ] 25% Fetch remote repository...        [==========                             ] 26% Fetch remote repository...        [============                           ] 32% Fetch remote repository...        [=============                          ] 33% Fetch remote repository...        [=============                          ] 35% Fetch remote repository...        [==============                         ] 36% Fetch remote repository...        [==============                         ] 38% Fetch remote repository...        [===============                        ] 39% Fetch remote repository...        [================                       ] 41% Fetch remote repository...        [================                       ] 42% Fetch remote repository...        [=================                      ] 44% Fetch remote repository...        [==================                     ] 45% Fetch remote repository...        [==================                     ] 47% Fetch remote repository...        [===================                    ] 48% Fetch remote repository...        [===================                    ] 50% Fetch remote repository...        [====================                   ] 51% Fetch remote repository...        [=====================                  ] 53% Fetch remote repository...        [=====================                  ] 54% Fetch remote repository...        [======================                 ] 56% Fetch remote repository...        [======================                 ] 57% Fetch remote repository...        [=======================                ] 59% Fetch remote repository...        [========================               ] 60% Fetch remote repository...        [========================               ] 62% Fetch remote repository...        [=========================              ] 63% Fetch remote repository...        [=========================              ] 65% Fetch remote repository...        [==========================             ] 66% Fetch remote repository...        [===========================            ] 68% Fetch remote repository...        [===========================            ] 69% Fetch remote repository...        [============================           ] 71% Fetch remote repository...        [============================           ] 72% Fetch remote repository...        [=============================          ] 74% Fetch remote repository...        [=============================          ] 75% Fetch remote repository...        [=============================          ] 75% Computing updates...              [=======================================] 100% Computing updates...             Installed packages:
-  Path                 | Version | Description                | Location             
-  -------              | ------- | -------                    | -------              
-  build-tools;31.0.0   | 31.0.0  | Android SDK Build-Tools 31 | build-tools/31.0.0/  
-  build-tools;37.0.0   | 37.0.0  | Android SDK Build-Tools 37 | build-tools/37.0.0/  
-  platform-tools       | 37.0.0  | Android SDK Platform-Tools | platform-tools/      
-  platforms;android-31 | 1       | Android SDK Platform 31    | platforms/android-31/
-  tools                | 2.0.0   | Android SDK Tools 2        | tools/               
-
-Available Packages:
-  Path                                                                            | Version           | Description                                                       
-  -------                                                                         | -------           | -------                                                           
-  add-ons;addon-google_apis-google-15                                             | 3                 | Google APIs                                                       
-  add-ons;addon-google_apis-google-16                                             | 4                 | Google APIs                                                       
-  add-ons;addon-google_apis-google-17                                             | 4                 | Google APIs                                                       
-  add-ons;addon-google_apis-google-18                                             | 4                 | Google APIs                                                       
-  add-ons;addon-google_apis-google-19                                             | 20                | Google APIs                                                       
-  add-ons;addon-google_apis-google-21                                             | 1                 | Google APIs                                                       
-  add-ons;addon-google_apis-google-22                                             | 1                 | Google APIs                                                       
-  add-ons;addon-google_apis-google-23                                             | 1                 | Google APIs                                                       
-  add-ons;addon-google_apis-google-24                                             | 1                 | Google APIs                                                       
-  build-tools;19.1.0                                                              | 19.1.0            | Android SDK Build-Tools 19.1                                      
-  build-tools;20.0.0                                                              | 20.0.0            | Android SDK Build-Tools 20                                        
-  build-tools;21.1.2                                                              | 21.1.2            | Android SDK Build-Tools 21.1.2                                    
-  build-tools;22.0.1                                                              | 22.0.1            | Android SDK Build-Tools 22.0.1                                    
-  build-tools;23.0.1                                                              | 23.0.1            | Android SDK Build-Tools 23.0.1                                    
-  build-tools;23.0.2                                                              | 23.0.2            | Android SDK Build-Tools 23.0.2                                    
-  build-tools;23.0.3                                                              | 23.0.3            | Android SDK Build-Tools 23.0.3                                    
-  build-tools;24.0.0                                                              | 24.0.0            | Android SDK Build-Tools 24                                        
-  build-tools;24.0.1                                                              | 24.0.1            | Android SDK Build-Tools 24.0.1                                    
-  build-tools;24.0.2                                                              | 24.0.2            | Android SDK Build-Tools 24.0.2                                    
-  build-tools;24.0.3                                                              | 24.0.3            | Android SDK Build-Tools 24.0.3                                    
-  build-tools;25.0.0                                                              | 25.0.0            | Android SDK Build-Tools 25                                        
-  build-tools;25.0.1                                                              | 25.0.1            | Android SDK Build-Tools 25.0.1                                    
-  build-tools;25.0.2                                                              | 25.0.2            | Android SDK Build-Tools 25.0.2                                    
-  build-tools;25.0.3                                                              | 25.0.3            | Android SDK Build-Tools 25.0.3                                    
-  build-tools;26.0.0                                                              | 26.0.0            | Android SDK Build-Tools 26                                        
-  build-tools;26.0.1                                                              | 26.0.1            | Android SDK Build-Tools 26.0.1                                    
-  build-tools;26.0.2                                                              | 26.0.2            | Android SDK Build-Tools 26.0.2                                    
-  build-tools;26.0.3                                                              | 26.0.3            | Android SDK Build-Tools 26.0.3                                    
-  build-tools;27.0.0                                                              | 27.0.0            | Android SDK Build-Tools 27                                        
-  build-tools;27.0.1                                                              | 27.0.1            | Android SDK Build-Tools 27.0.1                                    
-  build-tools;27.0.2                                                              | 27.0.2            | Android SDK Build-Tools 27.0.2                                    
-  build-tools;27.0.3                                                              | 27.0.3            | Android SDK Build-Tools 27.0.3                                    
-  build-tools;28.0.0                                                              | 28.0.0            | Android SDK Build-Tools 28                                        
-  build-tools;28.0.1                                                              | 28.0.1            | Android SDK Build-Tools 28.0.1                                    
-  build-tools;28.0.2                                                              | 28.0.2            | Android SDK Build-Tools 28.0.2                                    
-  build-tools;28.0.3                                                              | 28.0.3            | Android SDK Build-Tools 28.0.3                                    
-  build-tools;29.0.0                                                              | 29.0.0            | Android SDK Build-Tools 29                                        
-  build-tools;29.0.1                                                              | 29.0.1            | Android SDK Build-Tools 29.0.1                                    
-  build-tools;29.0.2                                                              | 29.0.2            | Android SDK Build-Tools 29.0.2                                    
-  build-tools;29.0.3                                                              | 29.0.3            | Android SDK Build-Tools 29.0.3                                    
-  build-tools;30.0.0                                                              | 30.0.0            | Android SDK Build-Tools 30                                        
-  build-tools;30.0.1                                                              | 30.0.1            | Android SDK Build-Tools 30.0.1                                    
-  build-tools;30.0.2                                                              | 30.0.2            | Android SDK Build-Tools 30.0.2                                    
-  build-tools;30.0.3                                                              | 30.0.3            | Android SDK Build-Tools 30.0.3                                    
-  build-tools;31.0.0                                                              | 31.0.0            | Android SDK Build-Tools 31                                        
-  build-tools;32.0.0                                                              | 32.0.0            | Android SDK Build-Tools 32                                        
-  build-tools;32.1.0-rc1                                                          | 32.1.0 rc1        | Android SDK Build-Tools 32.1-rc1                                  
-  build-tools;33.0.0                                                              | 33.0.0            | Android SDK Build-Tools 33                                        
-  build-tools;33.0.1                                                              | 33.0.1            | Android SDK Build-Tools 33.0.1                                    
-  build-tools;33.0.2                                                              | 33.0.2            | Android SDK Build-Tools 33.0.2                                    
-  build-tools;33.0.3                                                              | 33.0.3            | Android SDK Build-Tools 33.0.3                                    
-  build-tools;34.0.0                                                              | 34.0.0            | Android SDK Build-Tools 34                                        
-  build-tools;34.0.0-rc1                                                          | 34.0.0 rc1        | Android SDK Build-Tools 34-rc1                                    
-  build-tools;34.0.0-rc2                                                          | 34.0.0 rc2        | Android SDK Build-Tools 34-rc2                                    
-  build-tools;34.0.0-rc3                                                          | 34.0.0 rc3        | Android SDK Build-Tools 34-rc3                                    
-  build-tools;35.0.0                                                              | 35.0.0            | Android SDK Build-Tools 35                                        
-  build-tools;35.0.0-rc1                                                          | 35.0.0 rc1        | Android SDK Build-Tools 35-rc1                                    
-  build-tools;35.0.0-rc2                                                          | 35.0.0 rc2        | Android SDK Build-Tools 35-rc2                                    
-  build-tools;35.0.0-rc3                                                          | 35.0.0 rc3        | Android SDK Build-Tools 35-rc3                                    
-  build-tools;35.0.0-rc4                                                          | 35.0.0 rc4        | Android SDK Build-Tools 35-rc4                                    
-  build-tools;35.0.1                                                              | 35.0.1            | Android SDK Build-Tools 35.0.1                                    
-  build-tools;36.0.0                                                              | 36.0.0            | Android SDK Build-Tools 36                                        
-  build-tools;36.0.0-rc1                                                          | 36.0.0 rc1        | Android SDK Build-Tools 36-rc1                                    
-  build-tools;36.0.0-rc3                                                          | 36.0.0 rc3        | Android SDK Build-Tools 36-rc3                                    
-  build-tools;36.0.0-rc4                                                          | 36.0.0 rc4        | Android SDK Build-Tools 36-rc4                                    
-  build-tools;36.0.0-rc5                                                          | 36.0.0 rc5        | Android SDK Build-Tools 36-rc5                                    
-  build-tools;36.1.0                                                              | 36.1.0            | Android SDK Build-Tools 36.1                                      
-  build-tools;36.1.0-rc1                                                          | 36.1.0 rc1        | Android SDK Build-Tools 36.1-rc1                                  
-  build-tools;37.0.0                                                              | 37.0.0            | Android SDK Build-Tools 37                                        
-  build-tools;37.0.0-rc1                                                          | 37.0.0 rc1        | Android SDK Build-Tools 37-rc1                                    
-  build-tools;37.0.0-rc2                                                          | 37.0.0 rc2        | Android SDK Build-Tools 37-rc2                                    
-  build;lightbuild;0.0.10-alpha01                                                 | 0.0.10 rc1        | Lightbuild                                                        
-  build;templates                                                                 | 0.1.1             | Android Project Templates                                         
-  cmake;3.10.2.4988404                                                            | 3.10.2            | CMake 3.10.2.4988404                                              
-  cmake;3.18.1                                                                    | 3.18.1            | CMake 3.18.1                                                      
-  cmake;3.22.1                                                                    | 3.22.1            | CMake 3.22.1                                                      
-  cmake;3.30.3                                                                    | 3.30.3            | CMake 3.30.3                                                      
-  cmake;3.30.4                                                                    | 3.30.4            | CMake 3.30.4                                                      
-  cmake;3.30.5                                                                    | 3.30.5            | CMake 3.30.5                                                      
-  cmake;3.31.0                                                                    | 3.31.0            | CMake 3.31.0                                                      
-  cmake;3.31.1                                                                    | 3.31.1            | CMake 3.31.1                                                      
-  cmake;3.31.4                                                                    | 3.31.4            | CMake 3.31.4                                                      
-  cmake;3.31.5                                                                    | 3.31.5            | CMake 3.31.5                                                      
-  cmake;3.31.6                                                                    | 3.31.6            | CMake 3.31.6                                                      
-  cmake;3.6.4111459                                                               | 3.6.4111459       | CMake 3.6.4111459                                                 
-  cmake;4.0.2                                                                     | 4.0.2             | CMake 4.0.2                                                       
-  cmake;4.0.3                                                                     | 4.0.3             | CMake 4.0.3                                                       
-  cmake;4.1.0                                                                     | 4.1.0             | CMake 4.1.0                                                       
-  cmake;4.1.1                                                                     | 4.1.1             | CMake 4.1.1                                                       
-  cmake;4.1.2                                                                     | 4.1.2             | CMake 4.1.2                                                       
-  cmdline-tools;1.0                                                               | 1.0               | Android SDK Command-line Tools                                    
-  cmdline-tools;10.0                                                              | 10.0              | Android SDK Command-line Tools                                    
-  cmdline-tools;11.0                                                              | 11.0              | Android SDK Command-line Tools                                    
-  cmdline-tools;12.0                                                              | 12.0              | Android SDK Command-line Tools                                    
-  cmdline-tools;13.0                                                              | 13.0              | Android SDK Command-line Tools                                    
-  cmdline-tools;16.0                                                              | 16.0              | Android SDK Command-line Tools                                    
-  cmdline-tools;16.0-alpha01                                                      | 16.0.0 rc1        | Android SDK Command-line Tools                                    
-  cmdline-tools;17.0                                                              | 17.0              | Android SDK Command-line Tools                                    
-  cmdline-tools;19.0                                                              | 19.0              | Android SDK Command-line Tools                                    
-  cmdline-tools;19.0-alpha01                                                      | 19.0.0 rc1        | Android SDK Command-line Tools                                    
-  cmdline-tools;2.1                                                               | 2.1               | Android SDK Command-line Tools                                    
-  cmdline-tools;20.0                                                              | 20.0              | Android SDK Command-line Tools                                    
-  cmdline-tools;21.0                                                              | 21.0              | Android SDK Command-line Tools                                    
-  cmdline-tools;3.0                                                               | 3.0               | Android SDK Command-line Tools                                    
-  cmdline-tools;4.0                                                               | 4.0               | Android SDK Command-line Tools                                    
-  cmdline-tools;5.0                                                               | 5.0               | Android SDK Command-line Tools                                    
-  cmdline-tools;6.0                                                               | 6.0               | Android SDK Command-line Tools                                    
-  cmdline-tools;7.0                                                               | 7.0               | Android SDK Command-line Tools                                    
-  cmdline-tools;8.0                                                               | 8.0               | Android SDK Command-line Tools                                    
-  cmdline-tools;9.0                                                               | 9.0               | Android SDK Command-line Tools                                    
-  cmdline-tools;latest                                                            | 21.0              | Android SDK Command-line Tools (latest)                           
-  emulator                                                                        | 36.6.11           | Android Emulator                                                  
-  extras;android;m2repository                                                     | 47.0.0            | Android Support Repository                                        
-  extras;google;auto                                                              | 2.0               | Android Auto Desktop Head Unit Emulator                           
-  extras;google;google_play_services                                              | 49                | Google Play services                                              
-  extras;google;instantapps                                                       | 1.9.0             | Google Play Instant Development SDK (Deprecated)                  
-  extras;google;m2repository                                                      | 58                | Google Repository                                                 
-  extras;google;market_apk_expansion                                              | 1                 | Google Play APK Expansion library                                 
-  extras;google;market_licensing                                                  | 1                 | Google Play Licensing Library                                     
-  extras;google;simulators                                                        | 1                 | Android Auto API Simulators                                       
-  extras;google;webdriver                                                         | 2                 | Google Web Driver                                                 
-  ndk-bundle                                                                      | 22.1.7171670      | NDK                                                               
-  ndk;16.1.4479499                                                                | 16.1.4479499      | NDK (Side by side) 16.1.4479499                                   
-  ndk;17.2.4988734                                                                | 17.2.4988734      | NDK (Side by side) 17.2.4988734                                   
-  ndk;18.1.5063045                                                                | 18.1.5063045      | NDK (Side by side) 18.1.5063045                                   
-  ndk;19.2.5345600                                                                | 19.2.5345600      | NDK (Side by side) 19.2.5345600                                   
-  ndk;20.0.5594570                                                                | 20.0.5594570      | NDK (Side by side) 20.0.5594570                                   
-  ndk;20.1.5948944                                                                | 20.1.5948944      | NDK (Side by side) 20.1.5948944                                   
-  ndk;21.0.6113669                                                                | 21.0.6113669      | NDK (Side by side) 21.0.6113669                                   
-  ndk;21.1.6352462                                                                | 21.1.6352462      | NDK (Side by side) 21.1.6352462                                   
-  ndk;21.2.6472646                                                                | 21.2.6472646      | NDK (Side by side) 21.2.6472646                                   
-  ndk;21.3.6528147                                                                | 21.3.6528147      | NDK (Side by side) 21.3.6528147                                   
-  ndk;21.4.7075529                                                                | 21.4.7075529      | NDK (Side by side) 21.4.7075529                                   
-  ndk;22.0.7026061                                                                | 22.0.7026061      | NDK (Side by side) 22.0.7026061                                   
-  ndk;22.1.7171670                                                                | 22.1.7171670      | NDK (Side by side) 22.1.7171670                                   
-  ndk;23.0.7599858                                                                | 23.0.7599858      | NDK (Side by side) 23.0.7599858                                   
-  ndk;23.1.7779620                                                                | 23.1.7779620      | NDK (Side by side) 23.1.7779620                                   
-  ndk;23.2.8568313                                                                | 23.2.8568313      | NDK (Side by side) 23.2.8568313                                   
-  ndk;24.0.8215888                                                                | 24.0.8215888      | NDK (Side by side) 24.0.8215888                                   
-  ndk;25.0.8775105                                                                | 25.0.8775105      | NDK (Side by side) 25.0.8775105                                   
-  ndk;25.1.8937393                                                                | 25.1.8937393      | NDK (Side by side) 25.1.8937393                                   
-  ndk;25.2.9519653                                                                | 25.2.9519653      | NDK (Side by side) 25.2.9519653                                   
-  ndk;26.0.10792818                                                               | 26.0.10792818     | NDK (Side by side) 26.0.10792818                                  
-  ndk;26.1.10909125                                                               | 26.1.10909125     | NDK (Side by side) 26.1.10909125                                  
-  ndk;26.2.11394342                                                               | 26.2.11394342     | NDK (Side by side) 26.2.11394342                                  
-  ndk;26.3.11579264                                                               | 26.3.11579264     | NDK (Side by side) 26.3.11579264                                  
-  ndk;27.0.11718014                                                               | 27.0.11718014 rc1 | NDK (Side by side) 27.0.11718014                                  
-  ndk;27.0.11902837                                                               | 27.0.11902837 rc2 | NDK (Side by side) 27.0.11902837                                  
-  ndk;27.0.12077973                                                               | 27.0.12077973     | NDK (Side by side) 27.0.12077973                                  
-  ndk;27.1.12297006                                                               | 27.1.12297006     | NDK (Side by side) 27.1.12297006                                  
-  ndk;27.2.12479018                                                               | 27.2.12479018     | NDK (Side by side) 27.2.12479018                                  
-  ndk;27.3.13750724                                                               | 27.3.13750724     | NDK (Side by side) 27.3.13750724                                  
-  ndk;28.0.12433566                                                               | 28.0.12433566 rc1 | NDK (Side by side) 28.0.12433566                                  
-  ndk;28.0.12674087                                                               | 28.0.12674087 rc2 | NDK (Side by side) 28.0.12674087                                  
-  ndk;28.0.12916984                                                               | 28.0.12916984 rc3 | NDK (Side by side) 28.0.12916984                                  
-  ndk;28.0.13004108                                                               | 28.0.13004108     | NDK (Side by side) 28.0.13004108                                  
-  ndk;28.1.13356709                                                               | 28.1.13356709     | NDK (Side by side) 28.1.13356709                                  
-  ndk;28.2.13676358                                                               | 28.2.13676358     | NDK (Side by side) 28.2.13676358                                  
-  ndk;29.0.13113456                                                               | 29.0.13113456 rc1 | NDK (Side by side) 29.0.13113456                                  
-  ndk;29.0.13599879                                                               | 29.0.13599879 rc2 | NDK (Side by side) 29.0.13599879                                  
-  ndk;29.0.13846066                                                               | 29.0.13846066 rc3 | NDK (Side by side) 29.0.13846066                                  
-  ndk;29.0.14033849                                                               | 29.0.14033849 rc4 | NDK (Side by side) 29.0.14033849                                  
-  ndk;29.0.14206865                                                               | 29.0.14206865     | NDK (Side by side) 29.0.14206865                                  
-  ndk;30.0.14904198                                                               | 30.0.14904198 rc1 | NDK (Side by side) 30.0.14904198                                  
-  platform-tools                                                                  | 37.0.0            | Android SDK Platform-Tools                                        
-  platforms;android-10                                                            | 2                 | Android SDK Platform 10                                           
-  platforms;android-11                                                            | 2                 | Android SDK Platform 11                                           
-  platforms;android-12                                                            | 3                 | Android SDK Platform 12                                           
-  platforms;android-13                                                            | 1                 | Android SDK Platform 13                                           
-  platforms;android-14                                                            | 4                 | Android SDK Platform 14                                           
-  platforms;android-15                                                            | 5                 | Android SDK Platform 15                                           
-  platforms;android-16                                                            | 5                 | Android SDK Platform 16                                           
-  platforms;android-17                                                            | 3                 | Android SDK Platform 17                                           
-  platforms;android-18                                                            | 3                 | Android SDK Platform 18                                           
-  platforms;android-19                                                            | 4                 | Android SDK Platform 19                                           
-  platforms;android-20                                                            | 2                 | Android SDK Platform 20                                           
-  platforms;android-21                                                            | 2                 | Android SDK Platform 21                                           
-  platforms;android-22                                                            | 2                 | Android SDK Platform 22                                           
-  platforms;android-23                                                            | 3                 | Android SDK Platform 23                                           
-  platforms;android-24                                                            | 2                 | Android SDK Platform 24                                           
-  platforms;android-25                                                            | 3                 | Android SDK Platform 25                                           
-  platforms;android-26                                                            | 2                 | Android SDK Platform 26                                           
-  platforms;android-27                                                            | 3                 | Android SDK Platform 27                                           
-  platforms;android-28                                                            | 6                 | Android SDK Platform 28                                           
-  platforms;android-29                                                            | 5                 | Android SDK Platform 29                                           
-  platforms;android-30                                                            | 3                 | Android SDK Platform 30                                           
-  platforms;android-31                                                            | 1                 | Android SDK Platform 31                                           
-  platforms;android-32                                                            | 1                 | Android SDK Platform 32                                           
-  platforms;android-33                                                            | 3                 | Android SDK Platform 33                                           
-  platforms;android-34                                                            | 3                 | Android SDK Platform 34                                           
-  platforms;android-35                                                            | 2                 | Android SDK Platform 35                                           
-  platforms;android-36                                                            | 2                 | Android SDK Platform 36                                           
-  platforms;android-7                                                             | 3                 | Android SDK Platform 7                                            
-  platforms;android-8                                                             | 3                 | Android SDK Platform 8                                            
-  platforms;android-9                                                             | 2                 | Android SDK Platform 9                                            
-  skiaparser;1                                                                    | 6                 | Layout Inspector image server for API 29-30                       
-  skiaparser;2                                                                    | 3                 | Layout Inspector image server for API S                           
-  skiaparser;3                                                                    | 8                 | Layout Inspector image server for API 31-36                       
-  sources;android-15                                                              | 2                 | Sources for Android 15                                            
-  sources;android-16                                                              | 2                 | Sources for Android 16                                            
-  sources;android-17                                                              | 1                 | Sources for Android 17                                            
-  sources;android-18                                                              | 1                 | Sources for Android 18                                            
-  sources;android-19                                                              | 2                 | Sources for Android 19                                            
-  sources;android-20                                                              | 1                 | Sources for Android 20                                            
-  sources;android-21                                                              | 1                 | Sources for Android 21                                            
-  sources;android-22                                                              | 1                 | Sources for Android 22                                            
-  sources;android-23                                                              | 1                 | Sources for Android 23                                            
-  sources;android-24                                                              | 1                 | Sources for Android 24                                            
-  sources;android-25                                                              | 1                 | Sources for Android 25                                            
-  sources;android-26                                                              | 1                 | Sources for Android 26                                            
-  sources;android-27                                                              | 1                 | Sources for Android 27                                            
-  sources;android-28                                                              | 1                 | Sources for Android 28                                            
-  sources;android-29                                                              | 1                 | Sources for Android 29                                            
-  sources;android-30                                                              | 1                 | Sources for Android 30                                            
-  sources;android-31                                                              | 1                 | Sources for Android 31                                            
-  sources;android-32                                                              | 1                 | Sources for Android 32                                            
-  sources;android-33                                                              | 1                 | Sources for Android 33                                            
-  sources;android-34                                                              | 2                 | Sources for Android 34                                            
-  sources;android-35                                                              | 1                 | Sources for Android 35                                            
-  sources;android-36                                                              | 1                 | Sources for Android 36                                            
-  system-images;android-10;default;armeabi-v7a                                    | 5                 | ARM EABI v7a System Image                                         
-  system-images;android-10;default;x86                                            | 5                 | Intel x86 Atom System Image                                       
-  system-images;android-10;google_apis;armeabi-v7a                                | 6                 | Google APIs ARM EABI v7a System Image                             
-  system-images;android-10;google_apis;x86                                        | 6                 | Google APIs Intel x86 Atom System Image                           
-  system-images;android-14;default;armeabi-v7a                                    | 2                 | ARM EABI v7a System Image                                         
-  system-images;android-15;default;armeabi-v7a                                    | 5                 | ARM EABI v7a System Image                                         
-  system-images;android-15;default;x86                                            | 7                 | Intel x86 Atom System Image                                       
-  system-images;android-15;google_apis;armeabi-v7a                                | 6                 | Google APIs ARM EABI v7a System Image                             
-  system-images;android-15;google_apis;x86                                        | 7                 | Google APIs Intel x86 Atom System Image                           
-  system-images;android-16;default;armeabi-v7a                                    | 6                 | ARM EABI v7a System Image                                         
-  system-images;android-16;default;mips                                           | 1                 | MIPS System Image                                                 
-  system-images;android-16;default;x86                                            | 7                 | Intel x86 Atom System Image                                       
-  system-images;android-16;google_apis;armeabi-v7a                                | 6                 | Google APIs ARM EABI v7a System Image                             
-  system-images;android-16;google_apis;x86                                        | 7                 | Google APIs Intel x86 Atom System Image                           
-  system-images;android-17;default;armeabi-v7a                                    | 6                 | ARM EABI v7a System Image                                         
-  system-images;android-17;default;mips                                           | 1                 | MIPS System Image                                                 
-  system-images;android-17;default;x86                                            | 7                 | Intel x86 Atom System Image                                       
-  system-images;android-17;google_apis;armeabi-v7a                                | 6                 | Google APIs ARM EABI v7a System Image                             
-  system-images;android-17;google_apis;x86                                        | 7                 | Google APIs Intel x86 Atom System Image                           
-  system-images;android-18;default;armeabi-v7a                                    | 5                 | ARM EABI v7a System Image                                         
-  system-images;android-18;default;x86                                            | 4                 | Intel x86 Atom System Image                                       
-  system-images;android-18;google_apis;armeabi-v7a                                | 6                 | Google APIs ARM EABI v7a System Image                             
-  system-images;android-18;google_apis;x86                                        | 6                 | Google APIs Intel x86 Atom System Image                           
-  system-images;android-19;default;armeabi-v7a                                    | 5                 | ARM EABI v7a System Image                                         
-  system-images;android-19;default;x86                                            | 6                 | Intel x86 Atom System Image                                       
-  system-images;android-19;google_apis;armeabi-v7a                                | 40                | Google APIs ARM EABI v7a System Image                             
-  system-images;android-19;google_apis;x86                                        | 40                | Google APIs Intel x86 Atom System Image                           
-  system-images;android-21;android-tv;armeabi-v7a                                 | 3                 | Android TV ARM EABI v7a System Image                              
-  system-images;android-21;android-tv;x86                                         | 3                 | Android TV Intel x86 Atom System Image                            
-  system-images;android-21;default;arm64-v8a                                      | 4                 | ARM 64 v8a System Image                                           
-  system-images;android-21;default;armeabi-v7a                                    | 4                 | ARM EABI v7a System Image                                         
-  system-images;android-21;default;x86                                            | 5                 | Intel x86 Atom System Image                                       
-  system-images;android-21;default;x86_64                                         | 5                 | Intel x86_64 Atom System Image                                    
-  system-images;android-21;google_apis;arm64-v8a                                  | 32                | Google APIs ARM 64 v8a System Image                               
-  system-images;android-21;google_apis;armeabi-v7a                                | 32                | Google APIs ARM EABI v7a System Image                             
-  system-images;android-21;google_apis;x86                                        | 32                | Google APIs Intel x86 Atom System Image                           
-  system-images;android-21;google_apis;x86_64                                     | 32                | Google APIs Intel x86_64 Atom System Image                        
-  system-images;android-22;android-tv;x86                                         | 3                 | Android TV Intel x86 Atom System Image                            
-  system-images;android-22;default;arm64-v8a                                      | 2                 | ARM 64 v8a System Image                                           
-  system-images;android-22;default;armeabi-v7a                                    | 2                 | ARM EABI v7a System Image                                         
-  system-images;android-22;default;x86                                            | 6                 | Intel x86 Atom System Image                                       
-  system-images;android-22;default;x86_64                                         | 6                 | Intel x86_64 Atom System Image                                    
-  system-images;android-22;google_apis;arm64-v8a                                  | 26                | Google APIs ARM 64 v8a System Image                               
-  system-images;android-22;google_apis;armeabi-v7a                                | 26                | Google APIs ARM EABI v7a System Image                             
-  system-images;android-22;google_apis;x86                                        | 26                | Google APIs Intel x86 Atom System Image                           
-  system-images;android-22;google_apis;x86_64                                     | 26                | Google APIs Intel x86_64 Atom System Image                        
-  system-images;android-23;android-tv;armeabi-v7a                                 | 12                | Android TV ARM EABI v7a System Image                              
-  system-images;android-23;android-tv;x86                                         | 21                | Android TV Intel x86 Atom System Image                            
-  system-images;android-23;default;arm64-v8a                                      | 7                 | ARM 64 v8a System Image                                           
-  system-images;android-23;default;armeabi-v7a                                    | 6                 | ARM EABI v7a System Image                                         
-  system-images;android-23;default;x86                                            | 10                | Intel x86 Atom System Image                                       
-  system-images;android-23;default;x86_64                                         | 10                | Intel x86_64 Atom System Image                                    
-  system-images;android-23;google_apis;arm64-v8a                                  | 33                | Google APIs ARM 64 v8a System Image                               
-  system-images;android-23;google_apis;armeabi-v7a                                | 33                | Google APIs ARM EABI v7a System Image                             
-  system-images;android-23;google_apis;x86                                        | 33                | Google APIs Intel x86 Atom System Image                           
-  system-images;android-23;google_apis;x86_64                                     | 33                | Google APIs Intel x86_64 Atom System Image                        
-  system-images;android-24;android-tv;x86                                         | 22                | Android TV Intel x86 Atom System Image                            
-  system-images;android-24;default;arm64-v8a                                      | 9                 | ARM 64 v8a System Image                                           
-  system-images;android-24;default;armeabi-v7a                                    | 7                 | ARM EABI v7a System Image                                         
-  system-images;android-24;default;x86                                            | 8                 | Intel x86 Atom System Image                                       
-  system-images;android-24;default;x86_64                                         | 8                 | Intel x86_64 Atom System Image                                    
-  system-images;android-24;google_apis;arm64-v8a                                  | 29                | Google APIs ARM 64 v8a System Image                               
-  system-images;android-24;google_apis;x86                                        | 27                | Google APIs Intel x86 Atom System Image                           
-  system-images;android-24;google_apis;x86_64                                     | 27                | Google APIs Intel x86_64 Atom System Image                        
-  system-images;android-24;google_apis_playstore;x86                              | 19                | Google Play Intel x86 Atom System Image                           
-  system-images;android-25;android-tv;x86                                         | 16                | Android TV Intel x86 Atom System Image                            
-  system-images;android-25;android-wear;armeabi-v7a                               | 3                 | Android Wear ARM EABI v7a System Image                            
-  system-images;android-25;android-wear;x86                                       | 3                 | Android Wear Intel x86 Atom System Image                          
-  system-images;android-25;default;arm64-v8a                                      | 2                 | ARM 64 v8a System Image                                           
-  system-images;android-25;default;x86                                            | 1                 | Intel x86 Atom System Image                                       
-  system-images;android-25;default;x86_64                                         | 1                 | Intel x86_64 Atom System Image                                    
-  system-images;android-25;google_apis;arm64-v8a                                  | 20                | Google APIs ARM 64 v8a System Image                               
-  system-images;android-25;google_apis;armeabi-v7a                                | 18                | Google APIs ARM EABI v7a System Image                             
-  system-images;android-25;google_apis;x86                                        | 18                | Google APIs Intel x86 Atom System Image                           
-  system-images;android-25;google_apis;x86_64                                     | 18                | Google APIs Intel x86_64 Atom System Image                        
-  system-images;android-25;google_apis_playstore;x86                              | 9                 | Google Play Intel x86 Atom System Image                           
-  system-images;android-26;android-tv;x86                                         | 14                | Android TV Intel x86 Atom System Image                            
-  system-images;android-26;android-wear;x86                                       | 4                 | Android Wear Intel x86 Atom System Image                          
-  system-images;android-26;default;arm64-v8a                                      | 2                 | ARM 64 v8a System Image                                           
-  system-images;android-26;default;x86                                            | 1                 | Intel x86 Atom System Image                                       
-  system-images;android-26;default;x86_64                                         | 1                 | Intel x86_64 Atom System Image                                    
-  system-images;android-26;google_apis;arm64-v8a                                  | 3                 | Google APIs ARM 64 v8a System Image                               
-  system-images;android-26;google_apis;x86                                        | 16                | Google APIs Intel x86 Atom System Image                           
-  system-images;android-26;google_apis;x86_64                                     | 16                | Google APIs Intel x86_64 Atom System Image                        
-  system-images;android-26;google_apis_playstore;x86                              | 7                 | Google Play Intel x86 Atom System Image                           
-  system-images;android-27;android-tv;x86                                         | 9                 | Android TV Intel x86 Atom System Image                            
-  system-images;android-27;default;arm64-v8a                                      | 2                 | ARM 64 v8a System Image                                           
-  system-images;android-27;default;x86                                            | 1                 | Intel x86 Atom System Image                                       
-  system-images;android-27;default;x86_64                                         | 1                 | Intel x86_64 Atom System Image                                    
-  system-images;android-27;google_apis;arm64-v8a                                  | 3                 | Google APIs ARM 64 v8a System Image                               
-  system-images;android-27;google_apis;x86                                        | 11                | Google APIs Intel x86 Atom System Image                           
-  system-images;android-27;google_apis_playstore;x86                              | 3                 | Google Play Intel x86 Atom System Image                           
-  system-images;android-28;android-tv;x86                                         | 10                | Android TV Intel x86 Atom System Image                            
-  system-images;android-28;android-wear;x86                                       | 9                 | Wear OS Intel x86 Atom System Image                               
-  system-images;android-28;default;arm64-v8a                                      | 2                 | ARM 64 v8a System Image                                           
-  system-images;android-28;default;x86                                            | 4                 | Intel x86 Atom System Image                                       
-  system-images;android-28;default;x86_64                                         | 4                 | Intel x86_64 Atom System Image                                    
-  system-images;android-28;google_apis;arm64-v8a                                  | 2                 | Google APIs ARM 64 v8a System Image                               
-  system-images;android-28;google_apis;x86                                        | 12                | Google APIs Intel x86 Atom System Image                           
-  system-images;android-28;google_apis;x86_64                                     | 11                | Google APIs Intel x86_64 Atom System Image                        
-  system-images;android-28;google_apis_playstore;arm64-v8a                        | 2                 | Google ARM64-V8a Play ARM 64 v8a System Image                     
-  system-images;android-28;google_apis_playstore;x86                              | 9                 | Google Play Intel x86 Atom System Image                           
-  system-images;android-28;google_apis_playstore;x86_64                           | 8                 | Google Play Intel x86_64 Atom System Image                        
-  system-images;android-29;android-tv;x86                                         | 3                 | Android TV Intel x86 Atom System Image                            
-  system-images;android-29;default;arm64-v8a                                      | 8                 | ARM 64 v8a System Image                                           
-  system-images;android-29;default;x86                                            | 8                 | Intel x86 Atom System Image                                       
-  system-images;android-29;default;x86_64                                         | 8                 | Intel x86_64 Atom System Image                                    
-  system-images;android-29;google_apis;arm64-v8a                                  | 13                | Google APIs ARM 64 v8a System Image                               
-  system-images;android-29;google_apis;x86                                        | 13                | Google APIs Intel x86 Atom System Image                           
-  system-images;android-29;google_apis;x86_64                                     | 13                | Google APIs Intel x86_64 Atom System Image                        
-  system-images;android-29;google_apis_playstore;arm64-v8a                        | 9                 | Google Play ARM 64 v8a System Image                               
-  system-images;android-29;google_apis_playstore;x86                              | 9                 | Google Play Intel x86 Atom System Image                           
-  system-images;android-29;google_apis_playstore;x86_64                           | 9                 | Google Play Intel x86_64 Atom System Image                        
-  system-images;android-30;android-tv;x86                                         | 4                 | Android TV Intel x86 Atom System Image                            
-  system-images;android-30;android-wear-cn;arm64-v8a                              | 12                | China version of Wear OS 3 ARM 64 v8a System Image                
-  system-images;android-30;android-wear-cn;x86                                    | 12                | China version of Wear OS 3 Intel x86 Atom System Image            
-  system-images;android-30;android-wear;arm64-v8a                                 | 12                | Wear OS 3 ARM 64 v8a System Image                                 
-  system-images;android-30;android-wear;x86                                       | 12                | Wear OS 3 Intel x86 Atom System Image                             
-  system-images;android-30;aosp_atd;arm64-v8a                                     | 2                 | AOSP ATD ARM 64 v8a System Image                                  
-  system-images;android-30;aosp_atd;x86                                           | 1                 | AOSP ATD Intel x86 Atom System Image                              
-  system-images;android-30;aosp_atd;x86_64                                        | 2                 | AOSP ATD Intel x86_64 Atom System Image                           
-  system-images;android-30;default;arm64-v8a                                      | 2                 | ARM 64 v8a System Image                                           
-  system-images;android-30;default;x86_64                                         | 11                | Intel x86_64 Atom System Image                                    
-  system-images;android-30;google-tv;x86                                          | 4                 | Google TV Intel x86 Atom System Image                             
-  system-images;android-30;google_apis;arm64-v8a                                  | 16                | Google APIs ARM 64 v8a System Image                               
-  system-images;android-30;google_apis;x86                                        | 16                | Google APIs Intel x86 Atom System Image                           
-  system-images;android-30;google_apis;x86_64                                     | 16                | Google APIs Intel x86_64 Atom System Image                        
-  system-images;android-30;google_apis_playstore;arm64-v8a                        | 10                | Google Play ARM 64 v8a System Image                               
-  system-images;android-30;google_apis_playstore;x86                              | 9                 | Google Play Intel x86 Atom System Image                           
-  system-images;android-30;google_apis_playstore;x86_64                           | 10                | Google Play Intel x86_64 Atom System Image                        
-  system-images;android-30;google_atd;arm64-v8a                                   | 2                 | Google APIs ATD ARM 64 v8a System Image                           
-  system-images;android-30;google_atd;x86                                         | 1                 | Google APIs ATD Intel x86 Atom System Image                       
-  system-images;android-30;google_atd;x86_64                                      | 2                 | Google APIs ATD Intel x86_64 Atom System Image                    
-  system-images;android-31;android-tv;arm64-v8a                                   | 4                 | Android TV ARM 64 v8a System Image                                
-  system-images;android-31;android-tv;x86                                         | 4                 | Android TV Intel x86 Atom System Image                            
-  system-images;android-31;aosp_atd;arm64-v8a                                     | 1                 | AOSP ATD ARM 64 v8a System Image                                  
-  system-images;android-31;aosp_atd;x86_64                                        | 2                 | AOSP ATD Intel x86_64 Atom System Image                           
-  system-images;android-31;default;arm64-v8a                                      | 4                 | ARM 64 v8a System Image                                           
-  system-images;android-31;default;x86_64                                         | 5                 | Intel x86_64 Atom System Image                                    
-  system-images;android-31;google-tv;arm64-v8a                                    | 4                 | Google TV ARM 64 v8a System Image                                 
-  system-images;android-31;google-tv;x86                                          | 4                 | Google TV Intel x86 Atom System Image                             
-  system-images;android-31;google_apis;arm64-v8a                                  | 11                | Google APIs ARM 64 v8a System Image                               
-  system-images;android-31;google_apis;x86_64                                     | 14                | Google APIs Intel x86_64 Atom System Image                        
-  system-images;android-31;google_apis_playstore;arm64-v8a                        | 9                 | Google Play ARM 64 v8a System Image                               
-  system-images;android-31;google_apis_playstore;x86_64                           | 9                 | Google Play Intel x86_64 Atom System Image                        
-  system-images;android-31;google_atd;arm64-v8a                                   | 1                 | Google APIs ATD ARM 64 v8a System Image                           
-  system-images;android-31;google_atd;x86_64                                      | 2                 | Google APIs ATD Intel x86_64 Atom System Image                    
-  system-images;android-32;android-desktop;arm64-v8a                              | 5                 | Desktop ARM 64 v8a System Image                                   
-  system-images;android-32;android-desktop;x86_64                                 | 5                 | Desktop Intel x86_64 Atom System Image                            
-  system-images;android-32;aosp_atd;arm64-v8a                                     | 1                 | AOSP ATD ARM 64 v8a System Image                                  
-  system-images;android-32;aosp_atd;x86_64                                        | 1                 | AOSP ATD Intel x86_64 Atom System Image                           
-  system-images;android-32;default;arm64-v8a                                      | 2                 | ARM 64 v8a System Image                                           
-  system-images;android-32;default;x86_64                                         | 2                 | Intel x86_64 Atom System Image                                    
-  system-images;android-32;google_apis;arm64-v8a                                  | 8                 | Google APIs ARM 64 v8a System Image                               
-  system-images;android-32;google_apis;x86_64                                     | 8                 | Google APIs Intel x86_64 Atom System Image                        
-  system-images;android-32;google_apis_playstore;arm64-v8a                        | 4                 | Google Play ARM 64 v8a System Image                               
-  system-images;android-32;google_apis_playstore;x86_64                           | 4                 | Google Play Intel x86_64 Atom System Image                        
-  system-images;android-32;google_atd;arm64-v8a                                   | 1                 | Google APIs ATD ARM 64 v8a System Image                           
-  system-images;android-32;google_atd;x86_64                                      | 1                 | Google APIs ATD Intel x86_64 Atom System Image                    
-  system-images;android-33-ext5;google_apis_playstore;arm64-v8a                   | 2                 | Google Play ARM 64 v8a System Image                               
-  system-images;android-33-ext5;google_apis_playstore;x86_64                      | 2                 | Google Play Intel x86_64 Atom System Image                        
-  system-images;android-33;android-automotive-distant-display-playstore;arm64-v8a | 2                 | Automotive Distant Display with Google Play arm64-v8a System Image
-  system-images;android-33;android-automotive-distant-display-playstore;x86_64    | 2                 | Automotive Distant Display with Google Play x86_64 System Image   
-  system-images;android-33;android-automotive;arm64-v8a                           | 5                 | Android Automotive with Google APIs arm64-v8a System Image        
-  system-images;android-33;android-automotive;x86_64                              | 5                 | Android Automotive with Google APIs x86_64 System Image           
-  system-images;android-33;android-desktop;arm64-v8a                              | 4                 | Desktop ARM 64 v8a System Image                                   
-  system-images;android-33;android-desktop;x86_64                                 | 4                 | Desktop Intel x86_64 Atom System Image                            
-  system-images;android-33;android-tv;arm64-v8a                                   | 5                 | Android TV ARM 64 v8a System Image                                
-  system-images;android-33;android-tv;x86                                         | 5                 | Android TV Intel x86 Atom System Image                            
-  system-images;android-33;android-wear;arm64-v8a                                 | 4                 | Wear OS 4 ARM 64 v8a System Image                                 
-  system-images;android-33;android-wear;x86_64                                    | 4                 | Wear OS 4 Intel x86_64 Atom System Image                          
-  system-images;android-33;aosp_atd;arm64-v8a                                     | 2                 | AOSP ATD ARM 64 v8a System Image                                  
-  system-images;android-33;aosp_atd;x86_64                                        | 2                 | AOSP ATD Intel x86_64 Atom System Image                           
-  system-images;android-33;default;arm64-v8a                                      | 2                 | ARM 64 v8a System Image                                           
-  system-images;android-33;default;x86_64                                         | 2                 | Intel x86_64 Atom System Image                                    
-  system-images;android-33;google-tv;arm64-v8a                                    | 5                 | Google TV ARM 64 v8a System Image                                 
-  system-images;android-33;google-tv;x86                                          | 5                 | Google TV Intel x86 Atom System Image                             
-  system-images;android-33;google_apis;arm64-v8a                                  | 17                | Google APIs ARM 64 v8a System Image                               
-  system-images;android-33;google_apis;x86_64                                     | 17                | Google APIs Intel x86_64 Atom System Image                        
-  system-images;android-33;google_apis_playstore;arm64-v8a                        | 9                 | Google Play ARM 64 v8a System Image                               
-  system-images;android-33;google_apis_playstore;x86_64                           | 9                 | Google Play Intel x86_64 Atom System Image                        
-  system-images;android-33;google_atd;arm64-v8a                                   | 2                 | Google APIs ATD ARM 64 v8a System Image                           
-  system-images;android-33;google_atd;x86_64                                      | 2                 | Google APIs ATD Intel x86_64 Atom System Image                    
-  system-images;android-34-ext10;google_apis_playstore;arm64-v8a                  | 2                 | Google Play ARM 64 v8a System Image                               
-  system-images;android-34-ext10;google_apis_playstore;x86_64                     | 2                 | Google Play Intel x86_64 Atom System Image                        
-  system-images;android-34-ext11;google_apis_playstore;arm64-v8a                  | 1                 | Google Play ARM 64 v8a System Image                               
-  system-images;android-34-ext11;google_apis_playstore;x86_64                     | 1                 | Google Play Intel x86_64 Atom System Image                        
-  system-images;android-34-ext12;google_apis_playstore;arm64-v8a                  | 1                 | Google Play ARM 64 v8a System Image                               
-  system-images;android-34-ext12;google_apis_playstore;x86_64                     | 1                 | Google Play Intel x86_64 Atom System Image                        
-  system-images;android-34-ext8;google_apis_playstore;arm64-v8a                   | 2                 | Google Play ARM 64 v8a System Image                               
-  system-images;android-34-ext8;google_apis_playstore;x86_64                      | 2                 | Google Play Intel x86_64 Atom System Image                        
-  system-images;android-34-ext9;android-automotive-playstore;arm64-v8a            | 4                 | Android Automotive with Google Play arm64-v8a System Image        
-  system-images;android-34-ext9;android-automotive-playstore;x86_64               | 4                 | Android Automotive with Google Play x86_64 System Image           
-  system-images;android-34-ext9;android-automotive;arm64-v8a                      | 5                 | Android Automotive with Google APIs arm64-v8a System Image        
-  system-images;android-34-ext9;android-automotive;x86_64                         | 5                 | Android Automotive with Google APIs x86_64 System Image           
-  system-images;android-34;android-desktop;arm64-v8a                              | 1                 | Desktop ARM 64 v8a System Image                                   
-  system-images;android-34;android-desktop;x86_64                                 | 1                 | Desktop Intel x86_64 Atom System Image                            
-  system-images;android-34;android-tv;arm64-v8a                                   | 3                 | Android TV ARM 64 v8a System Image                                
-  system-images;android-34;android-tv;x86                                         | 3                 | Android TV Intel x86 Atom System Image                            
-  system-images;android-34;android-wear;arm64-v8a                                 | 1                 | Wear OS 5 ARM 64 v8a System Image                                 
-  system-images;android-34;android-wear;x86_64                                    | 1                 | Wear OS 5 Intel x86_64 Atom System Image                          
-  system-images;android-34;aosp_atd;arm64-v8a                                     | 2                 | AOSP ATD ARM 64 v8a System Image                                  
-  system-images;android-34;aosp_atd;x86_64                                        | 2                 | AOSP ATD Intel x86_64 Atom System Image                           
-  system-images;android-34;default;arm64-v8a                                      | 4                 | ARM 64 v8a System Image                                           
-  system-images;android-34;default;x86_64                                         | 4                 | Intel x86_64 Atom System Image                                    
-  system-images;android-34;google-tv;arm64-v8a                                    | 3                 | Google TV ARM 64 v8a System Image                                 
-  system-images;android-34;google-tv;x86                                          | 3                 | Google TV Intel x86 Atom System Image                             
-  system-images;android-34;google_apis;arm64-v8a                                  | 14                | Google APIs ARM 64 v8a System Image                               
-  system-images;android-34;google_apis;x86_64                                     | 14                | Google APIs Intel x86_64 Atom System Image                        
-  system-images;android-34;google_apis_playstore;arm64-v8a                        | 14                | Google Play ARM 64 v8a System Image                               
-  system-images;android-34;google_apis_playstore;x86_64                           | 14                | Google Play Intel x86_64 Atom System Image                        
-  system-images;android-34;google_atd;arm64-v8a                                   | 1                 | Google APIs ATD ARM 64 System Image                               
-  system-images;android-34;google_atd;x86_64                                      | 1                 | Google APIs ATD Intel x86_64 Atom System Image                    
-  system-images;android-35-ext14;google_apis_playstore;arm64-v8a                  | 1                 | Google Play ARM 64 v8a System Image                               
-  system-images;android-35-ext14;google_apis_playstore;x86_64                     | 1                 | Google Play Intel x86_64 Atom System Image                        
-  system-images;android-35-ext15;android-automotive-playstore;arm64-v8a           | 3                 | Android Automotive with Google Play arm64-v8a System Image        
-  system-images;android-35-ext15;android-automotive-playstore;x86_64              | 3                 | Android Automotive with Google Play x86_64 System Image           
-  system-images;android-35-ext15;android-automotive;arm64-v8a                     | 3                 | Android Automotive with Google APIs arm64-v8a System Image        
-  system-images;android-35-ext15;android-automotive;x86_64                        | 3                 | Android Automotive with Google APIs x86_64 System Image           
-  system-images;android-35-ext15;android-wear;arm64-v8a                           | 1                 | Wear OS 5.1 ARM 64 v8a System Image                               
-  system-images;android-35-ext15;android-wear;x86_64                              | 1                 | Wear OS 5.1 Intel x86_64 Atom System Image                        
-  system-images;android-35-ext15;google_apis;arm64-v8a                            | 1                 | Google APIs ARM 64 v8a System Image                               
-  system-images;android-35-ext15;google_apis;x86_64                               | 1                 | Google APIs Intel x86_64 Atom System Image                        
-  system-images;android-35-ext15;google_apis_playstore;arm64-v8a                  | 1                 | Google Play ARM 64 v8a System Image                               
-  system-images;android-35-ext15;google_apis_playstore;x86_64                     | 1                 | Google Play Intel x86_64 Atom System Image                        
-  system-images;android-35;aosp_atd;arm64-v8a                                     | 1                 | AOSP ATD ARM 64 System Image                                      
-  system-images;android-35;aosp_atd;x86_64                                        | 1                 | AOSP ATD Intel x86_64 Atom System Image                           
-  system-images;android-35;default;arm64-v8a                                      | 2                 | ARM 64 v8a System Image                                           
-  system-images;android-35;default;x86_64                                         | 2                 | Intel x86_64 Atom System Image                                    
-  system-images;android-35;google_apis;arm64-v8a                                  | 9                 | Google APIs ARM 64 v8a System Image                               
-  system-images;android-35;google_apis;x86_64                                     | 9                 | Google APIs Intel x86_64 Atom System Image                        
-  system-images;android-35;google_apis_playstore;arm64-v8a                        | 9                 | Google Play ARM 64 v8a System Image                               
-  system-images;android-35;google_apis_playstore;x86_64                           | 9                 | Google Play Intel x86_64 Atom System Image                        
-  system-images;android-35;google_apis_playstore_ps16k;arm64-v8a                  | 5                 | 16 KB Page Size Google Play ARM 64 v8a System Image               
-  system-images;android-35;google_apis_playstore_ps16k;x86_64                     | 5                 | 16 KB Page Size Google Play Intel x86_64 Atom System Image        
-  system-images;android-35;google_apis_ps16k;arm64-v8a                            | 5                 | 16 KB Page Size Google APIs ARM 64 v8a System Image               
-  system-images;android-35;google_apis_ps16k;x86_64                               | 5                 | 16 KB Page Size Google APIs Intel x86_64 Atom System Image        
-  system-images;android-35;google_atd;arm64-v8a                                   | 1                 | Google APIs ATD ARM 64 System Image                               
-  system-images;android-35;google_atd;x86_64                                      | 1                 | Google APIs ATD Intel x86_64 Atom System Image                    
-  system-images;android-36-ext18;google_apis;arm64-v8a                            | 1                 | Google APIs ARM 64 v8a System Image                               
-  system-images;android-36-ext18;google_apis;x86_64                               | 1                 | Google APIs Intel x86_64 Atom System Image                        
-  system-images;android-36-ext18;google_apis_playstore;arm64-v8a                  | 1                 | Google Play ARM 64 v8a System Image                               
-  system-images;android-36-ext18;google_apis_playstore;x86_64                     | 1                 | Google Play Intel x86_64 Atom System Image                        
-  system-images;android-36-ext19;google_apis;arm64-v8a                            | 1                 | Google APIs ARM 64 v8a System Image                               
-  system-images;android-36-ext19;google_apis;x86_64                               | 1                 | Google APIs Intel x86_64 Atom System Image                        
-  system-images;android-36-ext19;google_apis_playstore;arm64-v8a                  | 1                 | Google Play ARM 64 v8a System Image                               
-  system-images;android-36-ext19;google_apis_playstore;x86_64                     | 1                 | Google Play Intel x86_64 Atom System Image                        
-  system-images;android-36;android-tv;arm64-v8a                                   | 4                 | Android TV ARM 64 v8a System Image                                
-  system-images;android-36;android-tv;x86                                         | 4                 | Android TV Intel x86 Atom System Image                            
-  system-images;android-36;android-tv;x86_64                                      | 4                 | Android TV Intel x86_64 Atom System Image                         
-  system-images;android-36;android-wear-signed;arm64-v8a                          | 1                 | Wear OS 6.0 ARM 64 v8a System Image (signed)                      
-  system-images;android-36;android-wear-signed;x86_64                             | 1                 | Wear OS 6.0 Intel x86_64 Atom System Image (signed)               
-  system-images;android-36;default;arm64-v8a                                      | 2                 | ARM 64 v8a System Image                                           
-  system-images;android-36;default;x86_64                                         | 2                 | Intel x86_64 Atom System Image                                    
-  system-images;android-36;google-tv-ps16k;arm64-v8a                              | 4                 | 16 KB Page Size Google TV ARM 64 v8a System Image                 
-  system-images;android-36;google-tv-ps16k;x86_64                                 | 4                 | 16 KB Page Size Google TV Intel x86_64 Atom System Image          
-  system-images;android-36;google-tv;arm64-v8a                                    | 4                 | Google TV ARM 64 v8a System Image                                 
-  system-images;android-36;google-tv;x86                                          | 4                 | Google TV Intel x86 Atom System Image                             
-  system-images;android-36;google-tv;x86_64                                       | 4                 | Google TV Intel x86_64 Atom System Image                          
-  system-images;android-36;google_apis;arm64-v8a                                  | 7                 | Google APIs ARM 64 v8a System Image                               
-  system-images;android-36;google_apis;x86_64                                     | 7                 | Google APIs Intel x86_64 Atom System Image                        
-  system-images;android-36;google_apis_playstore;arm64-v8a                        | 7                 | Google Play ARM 64 v8a System Image                               
-  system-images;android-36;google_apis_playstore;x86_64                           | 7                 | Google Play Intel x86_64 Atom System Image                        
-  system-images;android-36;google_apis_playstore_ps16k;arm64-v8a                  | 7                 | 16 KB Page Size Google Play ARM 64 v8a System Image               
-  system-images;android-36;google_apis_playstore_ps16k;x86_64                     | 7                 | 16 KB Page Size Google Play Intel x86_64 Atom System Image        
-  system-images;android-36;google_apis_ps16k;arm64-v8a                            | 7                 | 16 KB Page Size Google APIs ARM 64 v8a System Image               
-  system-images;android-36;google_apis_ps16k;x86_64                               | 7                 | 16 KB Page Size Google APIs Intel x86_64 Atom System Image        
-
-Available Updates:
-  ID      | Installed | Available
-  ------- | -------   | -------  
-
-# Check that aidl can be executed
-# Search for Aidl
-#  -> found at /home/skaven/.buildozer/android/platform/android-sdk/build-tools/37.0.0/aidl
-# Run '/home/skaven/.buildozer/android/platform/android-sdk/build-tools/37.0.0/aidl' ...
-# Cwd None
-# Downloading platform api target if necessary
-# Android packages installation done.
-# Run '/usr/bin/python3 -m pythonforandroid.toolchain aab -h --color=always --storage-dir=/mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a --ndk-api=26 --ignore-setup-py --debug' ...
-# Cwd /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/python-for-android
-# Check application requirements
-# Compile platform
-# Run '/usr/bin/python3 -m pythonforandroid.toolchain create --dist_name=distiller --bootstrap=sdl2 --requirements=python3==3.10.10,kivy==2.1.0,ebooklib,beautifulsoup4,httpx --arch=arm64-v8a --copy-libs --color=always --storage-dir=/mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a --ndk-api=26 --ignore-setup-py --debug' ...
-# Cwd /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/python-for-android
-[WARNING]: prerequisites.py is experimental and does not support all prerequisites yet.
-[WARNING]: Please report any issues to the python-for-android issue tracker.
-[WARNING]: prerequisites.py is experimental and does not support all prerequisites yet.
-[WARNING]: Please report any issues to the python-for-android issue tracker.
-[1m[INFO][0m:    Recipe python3: version "3.10.10" requested
-[1m[INFO][0m:    Recipe kivy: version "2.1.0" requested
-[1m[INFO][0m:    Will compile for the following archs: arm64-v8a
-[1m[90m[DEBUG][39m[0m:   Create directory /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/build
-[1m[90m[DEBUG][39m[0m:   Create directory /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/dists
-[1m[90m[DEBUG][39m[0m:   Create directory /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/build/bootstrap_builds
-[1m[90m[DEBUG][39m[0m:   Create directory /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/build/other_builds
-[1m[INFO][0m:    Found Android API target in $ANDROIDAPI: 31
-[1m[INFO][0m:    Available Android APIs are (31)
-[1m[INFO][0m:    Requested API target 31 is available, continuing.
-[1m[INFO][0m:    Found NDK dir in $ANDROIDNDK: /home/skaven/.buildozer/android/platform/android-ndk-r25b
-[1m[INFO][0m:    Found NDK version 25b
-[1m[INFO][0m:    Getting NDK API version (i.e. minimum supported API) from user argument
-[1m[INFO][0m:    ccache is missing, the build will not be optimized in the future.
-[1m[90m[DEBUG][39m[0m:   All possible dists: []
-[1m[90m[DEBUG][39m[0m:   Dist matching name and arch: []
-[1m[90m[DEBUG][39m[0m:   Dist matching ndk_api and recipe: []
-[1m[INFO][0m:    No existing dists meet the given requirements!
-[1m[INFO][0m:    [1m[94mNo dist exists that meets your requirements, so one will be built.[0m
-[1m[INFO][0m:    Found a single valid recipe set: ['beautifulsoup4', 'ebooklib', 'hostpython3', 'httpx', 'libffi', 'openssl', 'sdl2_image', 'sdl2_mixer', 'sdl2_ttf', 'sqlite3', 'python3', 'sdl2', 'setuptools', 'six', 'pyjnius', 'android', 'kivy']
-[1m[INFO][0m:    The selected bootstrap is sdl2
-[1m[INFO][0m:    [1m[32m# Creating dist with sdl2 bootstrap[0m[39m
-[1m[INFO][0m:    [1m[94mDist will have name distiller and requirements (python3, kivy, ebooklib, beautifulsoup4, httpx)[0m
-[1m[INFO][0m:    Dist contains the following requirements as recipes: ['hostpython3', 'libffi', 'openssl', 'sdl2_image', 'sdl2_mixer', 'sdl2_ttf', 'sqlite3', 'python3', 'sdl2', 'setuptools', 'six', 'pyjnius', 'android', 'kivy']
-[1m[INFO][0m:    Dist will also contain modules (beautifulsoup4, idna, urllib3, httpx, requests, ebooklib, certifi, chardet) installed from pip
-[1m[INFO][0m:    Dist will be build in mode debug
-[1m[INFO][0m:    [36m-> directory context /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/build/bootstrap_builds/sdl2[39m
-[1m[INFO][0m:    [36m<- directory context /home/skaven/buildozer_build/android/platform/python-for-android[39m
-[1m[90m[DEBUG][39m[0m:   Create directory /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/dists/distiller
-[1m[INFO][0m:    [1m[94mRecipe build order is ['hostpython3', 'libffi', 'openssl', 'sdl2_image', 'sdl2_mixer', 'sdl2_ttf', 'sqlite3', 'python3', 'sdl2', 'setuptools', 'six', 'pyjnius', 'android', 'kivy'][0m
-[1m[INFO][0m:    [1m[94mThe requirements (beautifulsoup4, certifi, chardet, ebooklib, httpx, idna, requests, urllib3) were not found as recipes, they will be installed with pip.[0m
-[1m[INFO][0m:    [1m[32m# Downloading recipes [0m[39m
-[1m[INFO][0m:    [1m[32mDownloading hostpython3[0m[39m
-[1m[INFO][0m:    [36m-> directory context /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/packages/hostpython3[39m
-stty: 'standard input': Inappropriate ioctl for device
-[1m[90m[DEBUG][39m[0m:   [90m->[0m running basename https://www.python.org/ftp/python/3.10.10/Python-3.10.10.tgz[0m
-[1m[90m[DEBUG][39m[0m:   	Python-3.10.10.tgz
-[1m[INFO][0m:    hostpython3 download already cached, skipping
-[1m[INFO][0m:    [36m<- directory context /home/skaven/buildozer_build/android/platform/python-for-android[39m
-[1m[INFO][0m:    [1m[32mDownloading libffi[0m[39m
-[1m[INFO][0m:    [36m-> directory context /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/packages/libffi[39m
-stty: 'standard input': Inappropriate ioctl for device
-[1m[90m[DEBUG][39m[0m:   [90m->[0m running basename https://github.com/libffi/libffi/archive/v3.4.2.tar.gz[0m
-[1m[90m[DEBUG][39m[0m:   	v3.4.2.tar.gz
-[1m[INFO][0m:    libffi download already cached, skipping
-[1m[INFO][0m:    [36m<- directory context /home/skaven/buildozer_build/android/platform/python-for-android[39m
-[1m[INFO][0m:    [1m[32mDownloading openssl[0m[39m
-[1m[INFO][0m:    [36m-> directory context /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/packages/openssl[39m
-stty: 'standard input': Inappropriate ioctl for device
-[1m[90m[DEBUG][39m[0m:   [90m->[0m running basename https://www.openssl.org/source/openssl-1.1.1m.tar.gz[0m
-[1m[90m[DEBUG][39m[0m:   	openssl-1.1.1m.tar.gz
-[1m[INFO][0m:    openssl download already cached, skipping
-[1m[INFO][0m:    [36m<- directory context /home/skaven/buildozer_build/android/platform/python-for-android[39m
-[1m[INFO][0m:    [1m[32mDownloading sdl2_image[0m[39m
-[1m[INFO][0m:    [36m-> directory context /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/packages/sdl2_image[39m
-stty: 'standard input': Inappropriate ioctl for device
-[1m[90m[DEBUG][39m[0m:   [90m->[0m running basename https://github.com/libsdl-org/SDL_image/releases/download/release-2.6.2/SDL2_image-2.6.2.tar.gz[0m
-[1m[90m[DEBUG][39m[0m:   	SDL2_image-2.6.2.tar.gz
-[1m[INFO][0m:    sdl2_image download already cached, skipping
-[1m[INFO][0m:    [36m<- directory context /home/skaven/buildozer_build/android/platform/python-for-android[39m
-[1m[INFO][0m:    [1m[32mDownloading sdl2_mixer[0m[39m
-[1m[INFO][0m:    [36m-> directory context /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/packages/sdl2_mixer[39m
-stty: 'standard input': Inappropriate ioctl for device
-[1m[90m[DEBUG][39m[0m:   [90m->[0m running basename https://github.com/libsdl-org/SDL_mixer/releases/download/release-2.6.2/SDL2_mixer-2.6.2.tar.gz[0m
-[1m[90m[DEBUG][39m[0m:   	SDL2_mixer-2.6.2.tar.gz
-[1m[INFO][0m:    sdl2_mixer download already cached, skipping
-[1m[INFO][0m:    [36m<- directory context /home/skaven/buildozer_build/android/platform/python-for-android[39m
-[1m[INFO][0m:    [1m[32mDownloading sdl2_ttf[0m[39m
-[1m[INFO][0m:    [36m-> directory context /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/packages/sdl2_ttf[39m
-stty: 'standard input': Inappropriate ioctl for device
-[1m[90m[DEBUG][39m[0m:   [90m->[0m running basename https://github.com/libsdl-org/SDL_ttf/releases/download/release-2.20.1/SDL2_ttf-2.20.1.tar.gz[0m
-[1m[90m[DEBUG][39m[0m:   	SDL2_ttf-2.20.1.tar.gz
-[1m[INFO][0m:    sdl2_ttf download already cached, skipping
-[1m[INFO][0m:    [36m<- directory context /home/skaven/buildozer_build/android/platform/python-for-android[39m
-[1m[INFO][0m:    [1m[32mDownloading sqlite3[0m[39m
-[1m[INFO][0m:    [36m-> directory context /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/packages/sqlite3[39m
-stty: 'standard input': Inappropriate ioctl for device
-[1m[90m[DEBUG][39m[0m:   [90m->[0m running basename https://www.sqlite.org/2021/sqlite-amalgamation-3350500.zip[0m
-[1m[90m[DEBUG][39m[0m:   	sqlite-amalgamation-3350500.zip
-[1m[INFO][0m:    sqlite3 download already cached, skipping
-[1m[INFO][0m:    [36m<- directory context /home/skaven/buildozer_build/android/platform/python-for-android[39m
-[1m[INFO][0m:    [1m[32mDownloading python3[0m[39m
-[1m[INFO][0m:    [36m-> directory context /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/packages/python3[39m
-stty: 'standard input': Inappropriate ioctl for device
-[1m[90m[DEBUG][39m[0m:   [90m->[0m running basename https://www.python.org/ftp/python/3.10.10/Python-3.10.10.tgz[0m
-[1m[90m[DEBUG][39m[0m:   	Python-3.10.10.tgz
-[1m[INFO][0m:    python3 download already cached, skipping
-[1m[INFO][0m:    [36m<- directory context /home/skaven/buildozer_build/android/platform/python-for-android[39m
-[1m[INFO][0m:    [1m[32mDownloading sdl2[0m[39m
-[1m[INFO][0m:    [36m-> directory context /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/packages/sdl2[39m
-stty: 'standard input': Inappropriate ioctl for device
-[1m[90m[DEBUG][39m[0m:   [90m->[0m running basename https://github.com/libsdl-org/SDL/releases/download/release-2.26.1/SDL2-2.26.1.tar.gz[0m
-[1m[90m[DEBUG][39m[0m:   	SDL2-2.26.1.tar.gz
-[1m[INFO][0m:    sdl2 download already cached, skipping
-[1m[INFO][0m:    [36m<- directory context /home/skaven/buildozer_build/android/platform/python-for-android[39m
-[1m[INFO][0m:    [1m[32mDownloading setuptools[0m[39m
-[1m[INFO][0m:    [36m-> directory context /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/packages/setuptools[39m
-stty: 'standard input': Inappropriate ioctl for device
-[1m[90m[DEBUG][39m[0m:   [90m->[0m running basename https://pypi.python.org/packages/source/s/setuptools/setuptools-51.3.3.tar.gz[0m
-[1m[90m[DEBUG][39m[0m:   	setuptools-51.3.3.tar.gz
-[1m[INFO][0m:    setuptools download already cached, skipping
-[1m[INFO][0m:    [36m<- directory context /home/skaven/buildozer_build/android/platform/python-for-android[39m
-[1m[INFO][0m:    [1m[32mDownloading six[0m[39m
-[1m[INFO][0m:    [36m-> directory context /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/packages/six[39m
-stty: 'standard input': Inappropriate ioctl for device
-[1m[90m[DEBUG][39m[0m:   [90m->[0m running basename https://pypi.python.org/packages/source/s/six/six-1.15.0.tar.gz[0m
-[1m[90m[DEBUG][39m[0m:   	six-1.15.0.tar.gz
-[1m[INFO][0m:    six download already cached, skipping
-[1m[INFO][0m:    [36m<- directory context /home/skaven/buildozer_build/android/platform/python-for-android[39m
-[1m[INFO][0m:    [1m[32mDownloading pyjnius[0m[39m
-[1m[INFO][0m:    [36m-> directory context /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/packages/pyjnius[39m
-stty: 'standard input': Inappropriate ioctl for device
-[1m[90m[DEBUG][39m[0m:   [90m->[0m running basename https://github.com/kivy/pyjnius/archive/1.5.0.zip[0m
-[1m[90m[DEBUG][39m[0m:   	1.5.0.zip
-[1m[INFO][0m:    pyjnius download already cached, skipping
-[1m[INFO][0m:    [36m<- directory context /home/skaven/buildozer_build/android/platform/python-for-android[39m
-[1m[INFO][0m:    [1m[32mDownloading android[0m[39m
-[1m[INFO][0m:    Skipping android download as no URL is set
-[1m[INFO][0m:    [1m[32mDownloading kivy[0m[39m
-[1m[INFO][0m:    [36m-> directory context /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/packages/kivy[39m
-stty: 'standard input': Inappropriate ioctl for device
-[1m[90m[DEBUG][39m[0m:   [90m->[0m running basename https://github.com/kivy/kivy/archive/2.1.0.zip[0m
-[1m[90m[DEBUG][39m[0m:   	2.1.0.zip
-[1m[INFO][0m:    kivy download already cached, skipping
-[1m[INFO][0m:    [36m<- directory context /home/skaven/buildozer_build/android/platform/python-for-android[39m
-[1m[INFO][0m:    [1m[32m# Building all recipes for arch arm64-v8a[0m[39m
-[1m[INFO][0m:    [1m[32m# Unpacking recipes[0m[39m
-[1m[90m[DEBUG][39m[0m:   Create directory /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/build/other_builds/hostpython3/desktop
-[1m[INFO][0m:    [1m[32mUnpacking hostpython3 for arm64-v8a[0m[39m
-stty: 'standard input': Inappropriate ioctl for device
-[1m[90m[DEBUG][39m[0m:   [90m->[0m running basename https://www.python.org/ftp/python/3.10.10/Python-3.10.10.tgz[0m
-[1m[90m[DEBUG][39m[0m:   	Python-3.10.10.tgz
-[1m[INFO][0m:    [36m-> directory context /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/build/other_builds/hostpython3/desktop[39m
-[1m[90m[DEBUG][39m[0m:   Moving Python-3.10.10 to /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/build/other_builds/hostpython3/desktop/hostpython3
-[1m[INFO][0m:    [36m<- directory context /home/skaven/buildozer_build/android/platform/python-for-android[39m
-[1m[90m[DEBUG][39m[0m:   Create directory /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/build/other_builds/libffi/arm64-v8a__ndk_target_26
-[1m[INFO][0m:    [1m[32mUnpacking libffi for arm64-v8a[0m[39m
-stty: 'standard input': Inappropriate ioctl for device
-[1m[90m[DEBUG][39m[0m:   [90m->[0m running basename https://github.com/libffi/libffi/archive/v3.4.2.tar.gz[0m
-[1m[90m[DEBUG][39m[0m:   	v3.4.2.tar.gz
-[1m[INFO][0m:    [36m-> directory context /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/build/other_builds/libffi/arm64-v8a__ndk_target_26[39m
-[1m[90m[DEBUG][39m[0m:   Moving libffi-3.4.2 to /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/build/other_builds/libffi/arm64-v8a__ndk_target_26/libffi
-[1m[INFO][0m:    [36m<- directory context /home/skaven/buildozer_build/android/platform/python-for-android[39m
-[1m[90m[DEBUG][39m[0m:   Create directory /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/build/other_builds/openssl/arm64-v8a__ndk_target_26
-[1m[INFO][0m:    [1m[32mUnpacking openssl for arm64-v8a[0m[39m
-stty: 'standard input': Inappropriate ioctl for device
-[1m[90m[DEBUG][39m[0m:   [90m->[0m running basename https://www.openssl.org/source/openssl-1.1.1m.tar.gz[0m
-[1m[90m[DEBUG][39m[0m:   	openssl-1.1.1m.tar.gz
-[1m[INFO][0m:    [36m-> directory context /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/build/other_builds/openssl/arm64-v8a__ndk_target_26[39m
-[1m[90m[DEBUG][39m[0m:   Moving openssl-1.1.1m to /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/build/other_builds/openssl/arm64-v8a__ndk_target_26/openssl1.1
-[1m[INFO][0m:    [36m<- directory context /home/skaven/buildozer_build/android/platform/python-for-android[39m
-[1m[INFO][0m:    [1m[32mUnpacking sdl2_image for arm64-v8a[0m[39m
-stty: 'standard input': Inappropriate ioctl for device
-[1m[90m[DEBUG][39m[0m:   [90m->[0m running basename https://github.com/libsdl-org/SDL_image/releases/download/release-2.6.2/SDL2_image-2.6.2.tar.gz[0m
-[1m[90m[DEBUG][39m[0m:   	SDL2_image-2.6.2.tar.gz
-[1m[INFO][0m:    [36m-> directory context /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/build/bootstrap_builds/sdl2/jni[39m
-[1m[90m[DEBUG][39m[0m:   Moving SDL2_image-2.6.2 to /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/build/bootstrap_builds/sdl2/jni/SDL2_image
-[1m[INFO][0m:    [36m<- directory context /home/skaven/buildozer_build/android/platform/python-for-android[39m
-[1m[INFO][0m:    [1m[32mUnpacking sdl2_mixer for arm64-v8a[0m[39m
-stty: 'standard input': Inappropriate ioctl for device
-[1m[90m[DEBUG][39m[0m:   [90m->[0m running basename https://github.com/libsdl-org/SDL_mixer/releases/download/release-2.6.2/SDL2_mixer-2.6.2.tar.gz[0m
-[1m[90m[DEBUG][39m[0m:   	SDL2_mixer-2.6.2.tar.gz
-[1m[INFO][0m:    [36m-> directory context /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/build/bootstrap_builds/sdl2/jni[39m
-[1m[90m[DEBUG][39m[0m:   Moving SDL2_mixer-2.6.2 to /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/build/bootstrap_builds/sdl2/jni/SDL2_mixer
-[1m[INFO][0m:    [36m<- directory context /home/skaven/buildozer_build/android/platform/python-for-android[39m
-[1m[INFO][0m:    [1m[32mUnpacking sdl2_ttf for arm64-v8a[0m[39m
-stty: 'standard input': Inappropriate ioctl for device
-[1m[90m[DEBUG][39m[0m:   [90m->[0m running basename https://github.com/libsdl-org/SDL_ttf/releases/download/release-2.20.1/SDL2_ttf-2.20.1.tar.gz[0m
-[1m[90m[DEBUG][39m[0m:   	SDL2_ttf-2.20.1.tar.gz
-[1m[INFO][0m:    [36m-> directory context /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/build/bootstrap_builds/sdl2/jni[39m
-[1m[90m[DEBUG][39m[0m:   Moving SDL2_ttf-2.20.1 to /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/build/bootstrap_builds/sdl2/jni/SDL2_ttf
-[1m[INFO][0m:    [36m<- directory context /home/skaven/buildozer_build/android/platform/python-for-android[39m
-[1m[90m[DEBUG][39m[0m:   Create directory /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/build/other_builds/sqlite3/arm64-v8a__ndk_target_26
-[1m[INFO][0m:    [1m[32mUnpacking sqlite3 for arm64-v8a[0m[39m
-stty: 'standard input': Inappropriate ioctl for device
-[1m[90m[DEBUG][39m[0m:   [90m->[0m running basename https://www.sqlite.org/2021/sqlite-amalgamation-3350500.zip[0m
-[1m[90m[DEBUG][39m[0m:   	sqlite-amalgamation-3350500.zip
-[1m[INFO][0m:    [36m-> directory context /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/build/other_builds/sqlite3/arm64-v8a__ndk_target_26[39m
-[1m[90m[DEBUG][39m[0m:   Moving sqlite-amalgamation-3350500 to /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/build/other_builds/sqlite3/arm64-v8a__ndk_target_26/sqlite3
-[1m[INFO][0m:    [36m<- directory context /home/skaven/buildozer_build/android/platform/python-for-android[39m
-[1m[90m[DEBUG][39m[0m:   Create directory /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/build/other_builds/python3/arm64-v8a__ndk_target_26
-[1m[INFO][0m:    [1m[32mUnpacking python3 for arm64-v8a[0m[39m
-stty: 'standard input': Inappropriate ioctl for device
-[1m[90m[DEBUG][39m[0m:   [90m->[0m running basename https://www.python.org/ftp/python/3.10.10/Python-3.10.10.tgz[0m
-[1m[90m[DEBUG][39m[0m:   	Python-3.10.10.tgz
-[1m[INFO][0m:    [36m-> directory context /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/build/other_builds/python3/arm64-v8a__ndk_target_26[39m
-[1m[90m[DEBUG][39m[0m:   Moving Python-3.10.10 to /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/build/other_builds/python3/arm64-v8a__ndk_target_26/python3
-[1m[INFO][0m:    [36m<- directory context /home/skaven/buildozer_build/android/platform/python-for-android[39m
-[1m[INFO][0m:    [1m[32mUnpacking sdl2 for arm64-v8a[0m[39m
-stty: 'standard input': Inappropriate ioctl for device
-[1m[90m[DEBUG][39m[0m:   [90m->[0m running basename https://github.com/libsdl-org/SDL/releases/download/release-2.26.1/SDL2-2.26.1.tar.gz[0m
-[1m[90m[DEBUG][39m[0m:   	SDL2-2.26.1.tar.gz
-[1m[INFO][0m:    [36m-> directory context /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/build/bootstrap_builds/sdl2/jni[39m
-[1m[90m[DEBUG][39m[0m:   Moving SDL2-2.26.1 to /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/build/bootstrap_builds/sdl2/jni/SDL
-[1m[INFO][0m:    [36m<- directory context /home/skaven/buildozer_build/android/platform/python-for-android[39m
-[1m[90m[DEBUG][39m[0m:   Create directory /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/build/other_builds/setuptools/arm64-v8a__ndk_target_26
-[1m[INFO][0m:    [1m[32mUnpacking setuptools for arm64-v8a[0m[39m
-stty: 'standard input': Inappropriate ioctl for device
-[1m[90m[DEBUG][39m[0m:   [90m->[0m running basename https://pypi.python.org/packages/source/s/setuptools/setuptools-51.3.3.tar.gz[0m
-[1m[90m[DEBUG][39m[0m:   	setuptools-51.3.3.tar.gz
-[1m[INFO][0m:    [36m-> directory context /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/build/other_builds/setuptools/arm64-v8a__ndk_target_26[39m
-[1m[90m[DEBUG][39m[0m:   Moving setuptools-51.3.3 to /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/build/other_builds/setuptools/arm64-v8a__ndk_target_26/setuptools
-[1m[INFO][0m:    [36m<- directory context /home/skaven/buildozer_build/android/platform/python-for-android[39m
-[1m[90m[DEBUG][39m[0m:   Create directory /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/build/other_builds/six/arm64-v8a__ndk_target_26
-[1m[INFO][0m:    [1m[32mUnpacking six for arm64-v8a[0m[39m
-stty: 'standard input': Inappropriate ioctl for device
-[1m[90m[DEBUG][39m[0m:   [90m->[0m running basename https://pypi.python.org/packages/source/s/six/six-1.15.0.tar.gz[0m
-[1m[90m[DEBUG][39m[0m:   	six-1.15.0.tar.gz
-[1m[INFO][0m:    [36m-> directory context /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/build/other_builds/six/arm64-v8a__ndk_target_26[39m
-[1m[90m[DEBUG][39m[0m:   Moving six-1.15.0 to /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/build/other_builds/six/arm64-v8a__ndk_target_26/six
-[1m[INFO][0m:    [36m<- directory context /home/skaven/buildozer_build/android/platform/python-for-android[39m
-[1m[90m[DEBUG][39m[0m:   Create directory /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/build/other_builds/pyjnius-sdl2/arm64-v8a__ndk_target_26
-[1m[INFO][0m:    [1m[32mUnpacking pyjnius for arm64-v8a[0m[39m
-stty: 'standard input': Inappropriate ioctl for device
-[1m[90m[DEBUG][39m[0m:   [90m->[0m running basename https://github.com/kivy/pyjnius/archive/1.5.0.zip[0m
-[1m[90m[DEBUG][39m[0m:   	1.5.0.zip
-[1m[INFO][0m:    [36m-> directory context /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/build/other_builds/pyjnius-sdl2/arm64-v8a__ndk_target_26[39m
-[1m[90m[DEBUG][39m[0m:   Moving pyjnius-1.5.0 to /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/build/other_builds/pyjnius-sdl2/arm64-v8a__ndk_target_26/pyjnius
-[1m[INFO][0m:    [36m<- directory context /home/skaven/buildozer_build/android/platform/python-for-android[39m
-[1m[90m[DEBUG][39m[0m:   Create directory /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/build/other_builds/android-sdl2/arm64-v8a__ndk_target_26
-stty: 'standard input': Inappropriate ioctl for device
-[1m[90m[DEBUG][39m[0m:   [90m->[0m running cp -a /home/skaven/buildozer_build/android/platform/python-for-android/pythonforandroid/recipes/android/src /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/build/other_builds/android-sdl2/arm64-v8a__ndk_target_26/android[0m
-[1m[90m[DEBUG][39m[0m:   Create directory /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/build/other_builds/kivy/arm64-v8a__ndk_target_26
-[1m[INFO][0m:    [1m[32mUnpacking kivy for arm64-v8a[0m[39m
-stty: 'standard input': Inappropriate ioctl for device
-[1m[90m[DEBUG][39m[0m:   [90m->[0m running basename https://github.com/kivy/kivy/archive/2.1.0.zip[0m
-[1m[90m[DEBUG][39m[0m:   	2.1.0.zip
-[1m[INFO][0m:    [36m-> directory context /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/build/other_builds/kivy/arm64-v8a__ndk_target_26[39m
-[1m[90m[DEBUG][39m[0m:   Moving kivy-2.1.0 to /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/build/other_builds/kivy/arm64-v8a__ndk_target_26/kivy
-[1m[INFO][0m:    [36m<- directory context /home/skaven/buildozer_build/android/platform/python-for-android[39m
-[1m[INFO][0m:    [1m[32m# Prebuilding recipes[0m[39m
-[1m[INFO][0m:    [1m[32mPrebuilding hostpython3 for arm64-v8a[0m[39m
-[1m[INFO][0m:    hostpython3 has no prebuild_arm64_v8a, skipping
-[1m[INFO][0m:    [1m[32mApplying patches for hostpython3[arm64-v8a][0m[39m
-[1m[INFO][0m:    Applying patch patches/pyconfig_detection.patch
-stty: 'standard input': Inappropriate ioctl for device
-[1m[90m[DEBUG][39m[0m:   [90m->[0m running patch -t -d /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/build/other_builds/hostpython3/desktop/hostpython3 -p1 -i /home/skaven/buildozer_build/android/platform/python-for-android/pythonforandroid/recipes/hostpython3/patches/pyconfig_detection.patch[0m
-[1m[90m[DEBUG][39m[0m:   	patching file Lib/site.py
-[1m[90m[DEBUG][39m[0m:   	Hunk #1 succeeded at 524 (offset 37 lines).
-[1m[INFO][0m:    [1m[32mPrebuilding libffi for arm64-v8a[0m[39m
-[1m[INFO][0m:    libffi has no prebuild_arm64_v8a, skipping
-[1m[INFO][0m:    [1m[32mApplying patches for libffi[arm64-v8a][0m[39m
-[1m[INFO][0m:    Applying patch remove-version-info.patch
-stty: 'standard input': Inappropriate ioctl for device
-[1m[90m[DEBUG][39m[0m:   [90m->[0m running patch -t -d /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/build/other_builds/libffi/arm64-v8a__ndk_target_26/libffi -p1 -i /home/skaven/buildozer_build/android/platform/python-for-android/pythonforandroid/recipes/libffi/remove-version-info.patch[0m
-[1m[90m[DEBUG][39m[0m:   	patching file Makefile.am
-[1m[90m[DEBUG][39m[0m:   	Hunk #1 succeeded at 138 with fuzz 2 (offset -18 lines).
-[1m[INFO][0m:    [1m[32mPrebuilding openssl for arm64-v8a[0m[39m
-[1m[INFO][0m:    openssl has no prebuild_arm64_v8a, skipping
-[1m[INFO][0m:    [1m[32mPrebuilding sdl2_image for arm64-v8a[0m[39m
-[1m[INFO][0m:    [36m-> directory context /mnt/f/mywork/CurserProject/ReadBookSoon/.buildozer/android/platform/build-arm64-v8a/build/bootstrap_builds/sdl2/jni/SDL2_image/external[39m
-stty: 'standard input': Inappropriate ioctl for device
-[1m[90m[DEBUG][39m[0m:   [90m->[0m running download.sh[0m
-[1m[90m[DEBUG][39m[0m:   	Cloning into 'external/jpeg'...
-[1m[90m[DEBUG][39m[0m:   	remote: Enumerating objects: 417, done.[K
-[1m[90m[DEBUG][39m[0m:   	remote: Counting objects:   0% (1/417)[Kremote: Counting objects:   1% (5/417)[Kremote: Counting objects:   2% (9/417)[Kremote: Counting objects:   3% (13/417)[Kremote: Counting objects:   4% (17/417)[Kremote: Counting objects:   5% (21/417)[Kremote: Counting objects:   6% (26/417)[Kremote: Counting objects:   7% (30/417)[Kremote: Counting objects:   8% (34/417)[Kremote: Counting objects:   9% (38/417)[Kremote: Counting objects:  10% (42/417)[Kremote: Counting objects:  11% (46/417)[Kremote: Counting objects:  12% (51/417)[Kremote: Counting objects:  13% (55/417)[Kremote: Counting objects:  14% (59/417)[Kremote: Counting objects:  15% (63/417)[Kremote: Counting objects:  16% (67/417)[Kremote: Counting objects:  17% (71/417)[Kremote: Counting objects:  18% (76/417)[Kremote: Counting objects:  19% (80/417)[Kremote: Counting objects:  20% (84/417)[Kremote: Counting objects:  21% (88/417)[Kremote: Counting objects:  22% (92/417)[Kremote: Counting objects:  23% (96/417)[Kremote: Counting objects:  24% (101/417)[Kremote: Counting objects:  25% (105/417)[Kremote: Counting objects:  26% (109/417)[Kremote: Counting objects:  27% (113/417)[Kremote: Counting objects:  28% (117/417)[Kremote: Counting objects:  29% (121/417)[Kremote: Counting objects:  30% (126/417)[Kremote: Counting objects:  31% (130/417)[Kremote: Counting objects:  32% (134/417)[Kremote: Counting objects:  33% (138/417)[Kremote: Counting objects:  34% (142/417)[Kremote: Counting objects:  35% (146/417)[Kremote: Counting objects:  36% (151/417)[Kremote: Counting objects:  37% (155/417)[Kremote: Counting objects:  38% (159/417)[Kremote: Counting objects:  39% (163/417)[Kremote: Counting objects:  40% (167/417)[Kremote: Counting objects:  41% (171/417)[Kremote: Counting objects:  42% (176/417)[Kremote: Counting objects:  43% (180/417)[Kremote: Counting objects:  44% (184/417)[Kremote: Counting objects:  45% (188/417)[Kremote: Counting objects:  46% (192/417)[Kremote: Counting objects:  47% (196/417)[Kremote: Counting objects:  48% (201/417)[Kremote: Counting objects:  49% (205/417)[Kremote: Counting objects:  50% (209/417)[Kremote: Counting objects:  51% (213/417)[Kremote: Counting objects:  52% (217/417)[Kremote: Counting objects:  53% (222/417)[Kremote: Counting objects:  54% (226/417)[Kremote: Counting objects:  55% (230/417)[Kremote: Counting objects:  56% (234/417)[Kremote: Counting objects:  57% (238/417)[Kremote: Counting objects:  58% (242/417)[Kremote: Counting objects:  59% (247/417)[Kremote: Counting objects:  60% (251/417)[Kremote: Counting objects:  61% (255/417)[Kremote: Counting objects:  62% (259/417)[Kremote: Counting objects:  63% (263/417)[Kremote: Counting objects:  64% (267/417)[Kremote: Counting objects:  65% (272/417)[Kremote: Counting objects:  66% (276/417)[Kremote: Counting objects:  67% (280/417)[Kremote: Counting objects:  68% (284/417)[Kremote: Counting objects:  69% (288/417)[Kremote: Counting objects:  70% (292/417)[Kremote: Counting objects:  71% (297/417)[Kremote: Counting objects:  72% (301/417)[Kremote: Counting objects:  73% (305/417)[Kremote: Counting objects:  74% (309/417)[Kremote: Counting objects:  75% (313/417)[Kremote: Counting objects:  76% (317/417)[Kremote: Counting objects:  77% (322/417)[Kremote: Counting objects:  78% (326/417)[Kremote: Counting objects:  79% (330/417)[Kremote: Counting objects:  80% (334/417)[Kremote: Counting objects:  81% (338/417)[Kremote: Counting objects:  82% (342/417)[Kremote: Counting objects:  83% (347/417)[Kremote: Counting objects:  84% (351/417)[Kremote: Counting objects:  85% (355/417)[Kremote: Counting objects:  86% (359/417)[Kremote: Counting objects:  87% (363/417)[Kremote: Counting objects:  88% (367/417)[Kremote: Counting objects:  89% (372/417)[Kremote: Counting objects:  90% (376/417)[Kremote: Counting objects:  91% (380/417)[Kremote: Counting objects:  92% (384/417)[Kremote: Counting objects:  93% (388/417)[Kremote: Counting objects:  94% (392/417)[Kremote: Counting objects:  95% (397/417)[Kremote: Counting objects:  96% (401/417)[Kremote: Counting objects:  97% (405/417)[Kremote: Counting objects:  98% (409/417)[Kremote: Counting objects:  99% (413/417)[Kremote: Counting objects: 100% (417/417)[Kremote: Counting objects: 100% (417/417), done.[K
-[1m[90m[DEBUG][39m[0m:   	remote: Compressing objects:   0% (1/252)[Kremote: Compressing objects:   1% (3/252)[Kremote: Compressing objects:   2% (6/252)[Kremote: Compressing objects:   3% (8/252)[Kremote: Compressing objects:   4% (11/252)[Kremote: Compressing objects:   5% (13/252)[Kremote: Compressing objects:   6% (16/252)[Kremote: Compressing objects:   7% (18/252)[Kremote: Compressing objects:   8% (21/252)[Kremote: Compressing objects:   9% (23/252)[Kremote: Compressing objects:  10% (26/252)[Kremote: Compressing objects:  11% (28/252)[Kremote: Compressing objects:  12% (31/252)[Kremote: Compressing objects:  13% (33/252)[Kremote: Compressing objects:  14% (36/252)[Kremote: Compressing objects:  15% (38/252)[Kremote: Compressing objects:  16% (41/252)[Kremote: Compressing objects:  17% (43/252)[Kremote: Compressing objects:  18% (46/252)[Kremote: Compressing objects:  19% (48/252)[Kremote: Compressing objects:  20% (51/252)[Kremote: Compressing objects:  21% (53/252)[Kremote: Compressing objects:  22% (56/252)[Kremote: Compressing objects:  23% (58/252)[Kremote: Compressing objects:  24% (61/252)[Kremote: Compressing objects:  25% (63/252)[Kremote: Compressing objects:  26% (66/252)[Kremote: Compressing objects:  27% (69/252)[Kremote: Compressing objects:  28% (71/252)[Kremote: Compressing objects:  29% (74/252)[Kremote: Compressing objects:  30% (76/252)[Kremote: Compressing objects:  31% (79/252)[Kremote: Compressing objects:  32% (81/252)[Kremote: Compressing objects:  33% (84/252)[Kremote: Compressing objects:  34% (86/252)[Kremote: Compressing objects:  35% (89/252)[Kremote: Compressing objects:  36% (91/252)[Kremote: Compressing objects:  37% (94/252)[Kremote: Compressing objects:  38% (96/252)[Kremote: Compressing objects:  39% (99/252)[Kremote: Compressing objects:  40% (101/252)[Kremote: Compressing objects:  41% (104/252)[Kremote: Compressing objects:  42% (106/252)[Kremote: Compressing objects:  43% (109/252)[Kremote: Compressing objects:  44% (111/252)[Kremote: Compressing objects:  45% (114/252)[Kremote: Compressing objects:  46% (116/252)[Kremote: Compressing objects:  47% (119/252)[Kremote: Compressing objects:  48% (121/252)[Kremote: Compressing objects:  49% (124/252)[Kremote: Compressing objects:  50% (126/252)[Kremote: Compressing objects:  51% (129/252)[Kremote: Compressing objects:  52% (132/252)[Kremote: Compressing objects:  53% (134/252)[Kremote: Compressing objects:  54% (137/252)[Kremote: Compressing objects:  55% (139/252)[Kremote: Compressing objects:  56% (142/252)[Kremote: Compressing objects:  57% (144/252)[Kremote: Compressing objects:  58% (147/252)[Kremote: Compressing objects:  59% (149/252)[Kremote: Compressing objects:  60% (152/252)[Kremote: Compressing objects:  61% (154/252)[Kremote: Compressing objects:  62% (157/252)[Kremote: Compressing objects:  63% (159/252)[Kremote: Compressing objects:  64% (162/252)[Kremote: Compressing objects:  65% (164/252)[Kremote: Compressing objects:  66% (167/252)[Kremote: Compressing objects:  67% (169/252)[Kremote: Compressing objects:  68% (172/252)[Kremote: Compressing objects:  69% (174/252)[Kremote: Compressing objects:  70% (177/252)[Kremote: Compressing objects:  71% (179/252)[Kremote: Compressing objects:  72% (182/252)[Kremote: Compressing objects:  73% (184/252)[Kremote: Compressing objects:  74% (187/252)[Kremote: Compressing objects:  75% (189/252)[Kremote: Compressing objects:  76% (192/252)[Kremote: Compressing objects:  77% (195/252)[Kremote: Compressing objects:  78% (197/252)[Kremote: Compressing objects:  79% (200/252)[Kremote: Compressing objects:  80% (202/252)[Kremote: Compressing objects:  81% (205/252)[Kremote: Compressing objects:  82% (207/252)[Kremote: Compressing objects:  83% (210/252)[Kremote: Compressing objects:  84% (212/252)[Kremote: Compressing objects:  85% (215/252)[Kremote: Compressing objects:  86% (217/252)[Kremote: Compressing objects:  87% (220/252)[Kremote: Compressing objects:  88% (222/252)[Kremote: Compressing objects:  89% (225/252)[Kremote: Compressing objects:  90% (227/252)[Kremote: Compressing objects:  91% (230/252)[Kremote: Compressing objects:  92% (232/252)[Kremote: Compressing objects:  93% (235/252)[Kremote: Compressing objects:  94% (237/252)[Kremote: Compressing objects:  95% (240/252)[Kremote: Compressing objects:  96% (242/252)[Kremote: Compressing objects:  97% (245/252)[Kremote: Compressing objects:  98% (247/252)[Kremote: Compressing objects:  99% (250/252)[Kremote: Compressing objects: 100% (252/252)[Kremote: Compressing objects: 100% (252/252), done.[K
-[1m[90m[DEBUG][39m[0m:   	Receiving objects:   0% (1/417)Receiving objects:   1% (5/417)Receiving objects:   2% (9/417)Receiving objects:   3% (13/417)Receiving objects:   4% (17/417)Receiving objects:   5% (21/417)Receiving objects:   6% (26/417)Receiving objects:   7% (30/417)Receiving objects:   8% (34/417)Receiving objects:   9% (38/417)Receiving objects:  10% (42/417)Receiving objects:  11% (46/417)Receiving objects:  12% (51/417)Receiving objects:  13% (55/417)Receiving objects:  14% (59/417)Receiving objects:  15% (63/417)Receiving objects:  16% (67/417)Receiving objects:  17% (71/417)Receiving objects:  18% (76/417)Receiving objects:  19% (80/417)Receiving objects:  20% (84/417)Receiving objects:  21% (88/417)Receiving objects:  22% (92/417)Receiving objects:  23% (96/417)Receiving objects:  24% (101/417)Receiving objects:  25% (105/417)Receiving objects:  26% (109/417)Receiving objects:  27% (113/417)Receiving objects:  28% (117/417)Receiving objects:  29% (121/417)Receiving objects:  30% (126/417)Receiving objects:  31% (130/417)Receiving objects:  32% (134/417)Receiving objects:  33% (138/417)Receiving objects:  34% (142/417)Receiving objects:  35% (146/417)Receiving objects:  36% (151/417)Receiving objects:  37% (155/417)Receiving objects:  38% (159/417)Receiving objects:  39% (163/417)Receiving objects:  40% (167/417)Receiving objects:  41% (171/417)Receiving objects:  42% (176/417)Receiving objects:  43% (180/417)Receiving objects:  44% (184/417)Receiving objects:  45% (188/417)Receiving objects:  46% (192/417)Receiving objects:  47% (196/417)Receiving objects:  48% (201/417)Receiving objects:  49% (205/417)Receiving objects:  50% (209/417)Receiving objects:  51% (213/417)Receiving objects:  52% (217/417)Receiving objects:  53% (222/417)Receiving objects:  54% (226/417)Receiving objects:  55% (230/417)Receiving objects:  56% (234/417)Receiving objects:  57% (238/417)Receiving objects:  58% (242/417)Receiving objects:  59% (247/417)Receiving objects:  60% (251/417)Receiving objects:  61% (255/417)Receiving objects:  62% (259/417)Receiving objects:  63% (263/417)Receiving objects:  64% (267/417)Receiving objects:  65% (272/417)Receiving objects:  66% (276/417)Receiving objects:  67% (280/417)Receiving objects:  68% (284/417)Receiving objects:  69% (288/417)Receiving objects:  70% (292/417)Receiving objects:  71% (297/417)remote: Total 417 (delta 234), reused 342 (delta 161), pack-reused 0 (from 0)[K
-[1m[90m[DEBUG][39m[0m:   	Receiving objects:  72% (301/417)Receiving objects:  73% (305/417)Receiving objects:  74% (309/417)Receiving objects:  75% (313/417)Receiving objects:  76% (317/417)Receiving objects:  77% (322/417)Receiving objects:  78% (326/417)Receiving objects:  79% (330/417)Receiving objects:  80% (334/417)Receiving objects:  81% (338/417)Receiving objects:  82% (342/417)Receiving objects:  83% (347/417)Receiving objects:  84% (351/417)Receiving objects:  85% (355/417)Receiving objects:  86% (359/417)Receiving objects:  87% (363/417)Receiving objects:  88% (367/417)Receiving objects:  89% (372/417)Receiving objects:  90% (376/417)Receiving objects:  91% (380/417)Receiving objects:  92% (384/417)Receiving objects:  93% (388/417)Receiving objects:  94% (392/417)Receiving objects:  95% (397/417)Receiving objects:  96% (401/417)Receiving objects:  97% (405/417)Receiving objects:  98% (409/417)Receiving objects:  99% (413/417)Receiving objects: 100% (417/417)Receiving objects: 100% (417/417), 1.21 MiB | 2.62 MiB/s, done.
-[1m[90m[DEBUG][39m[0m:   	Resolving deltas:   0% (0/234)Resolving deltas:   1% (3/234)Resolving deltas:   2% (5/234)Resolving deltas:   3% (8/234)Resolving deltas:   4% (10/234)Resolving deltas:   5% (12/234)Resolving deltas:   6% (15/234)Resolving deltas:   7% (18/234)Resolving deltas:   8% (19/234)Resolving deltas:   9% (22/234)Resolving deltas:  10% (24/234)Resolving deltas:  11% (26/234)Resolving deltas:  12% (30/234)Resolving deltas:  13% (32/234)Resolving deltas:  14% (33/234)Resolving deltas:  15% (36/234)Resolving deltas:  16% (38/234)Resolving deltas:  17% (40/234)Resolving deltas:  18% (43/234)Resolving deltas:  19% (46/234)Resolving deltas:  20% (47/234)Resolving deltas:  21% (50/234)Resolving deltas:  22% (52/234)Resolving deltas:  23% (54/234)Resolving deltas:  24% (57/234)Resolving deltas:  25% (59/234)Resolving deltas:  26% (61/234)Resolving deltas:  27% (64/234)Resolving deltas:  28% (66/234)Resolving deltas:  29% (68/234)Resolving deltas:  30% (71/234)Resolving deltas:  31% (74/234)Resolving deltas:  32% (75/234)Resolving deltas:  33% (78/234)Resolving deltas:  34% (80/234)Resolving deltas:  35% (82/234)Resolving deltas:  36% (85/234)Resolving deltas:  37% (87/234)Resolving deltas:  38% (89/234)Resolving deltas:  39% (92/234)Resolving deltas:  40% (94/234)Resolving deltas:  41% (96/234)Resolving deltas:  42% (99/234)Resolving deltas:  43% (101/234)Resolving deltas:  44% (103/234)Resolving deltas:  45% (106/234)Resolving deltas:  46% (108/234)Resolving deltas:  47% (110/234)Resolving deltas:  48% (114/234)Resolving deltas:  49% (115/234)Resolving deltas:  50% (118/234)Resolving deltas:  51% (121/234)Resolving deltas:  52% (122/234)Resolving deltas:  53% (126/234)Resolving deltas:  54% (127/234)Resolving deltas:  55% (131/234)Resolving deltas:  56% (132/234)Resolving deltas:  57% (134/234)Resolving deltas:  58% (136/234)Resolving deltas:  59% (140/234)Resolving deltas:  60% (141/234)Resolving deltas:  61% (143/234)Resolving deltas:  62% (147/234)Resolving deltas:  63% (148/234)Resolving deltas:  64% (150/234)Resolving deltas:  65% (153/234)Resolving deltas:  66% (155/234)Resolving deltas:  67% (158/234)Resolving deltas:  68% (160/234)Resolving deltas:  69% (163/234)Resolving deltas:  70% (164/234)Resolving deltas:  71% (167/234)Resolving deltas:  72% (170/234)Resolving deltas:  73% (172/234)Resolving deltas:  74% (174/234)Resolving deltas:  75% (176/234)Resolving deltas:  76% (178/234)Resolving deltas:  77% (181/234)Resolving deltas:  78% (183/234)Resolving deltas:  79% (185/234)Resolving deltas:  80% (188/234)Resolving deltas:  81% (190/234)Resolving deltas:  82% (192/234)Resolving deltas:  83% (195/234)Resolving deltas:  84% (197/234)Resolving deltas:  85% (199/234)Resolving deltas:  86% (202/234)Resolving deltas:  87% (205/234)Resolving deltas:  88% (206/234)Resolving deltas:  89% (210/234)Resolving deltas:  90% (211/234)Resolving deltas:  91% (213/234)Resolving deltas:  92% (216/234)Resolving deltas:  93% (218/234)Resolving deltas:  94% (220/234)Resolving deltas:  95% (223/234)Resolving deltas:  96% (225/234)Resolving deltas:  97% (227/234)Resolving deltas:  98% (230/234)Resolving deltas:  99% (232/234)Resolving deltas: 100% (234/234)Resolving deltas: 100% (234/234), done.
-[1m[90m[DEBUG][39m[0m:   	Cloning into 'external/libpng'...
-[1m[90m[DEBUG][39m[0m:   	remote: Enumerating objects: 111903, done.[K
-[1m[90m[DEBUG][39m[0m:   	remote: Counting objects:   0% (1/702)[Kremote: Counting objects:   1% (8/702)[Kremote: Counting objects:   2% (15/702)[Kremote: Counting objects:   3% (22/702)[Kremote: Counting objects:   4% (29/702)[Kremote: Counting objects:   5% (36/702)[Kremote: Counting objects:   6% (43/702)[Kremote: Counting objects:   7% (50/702)[Kremote: Counting objects:   8% (57/702)[Kremote: Counting objects:   9% (64/702)[Kremote: Counting objects:  10% (71/702)[Kremote: Counting objects:  11% (78/702)[Kremote: Counting objects:  12% (85/702)[Kremote: Counting objects:  13% (92/702)[Kremote: Counting objects:  14% (99/702)[Kremote: Counting objects:  15% (106/702)[Kremote: Counting objects:  16% (113/702)[Kremote: Counting objects:  17% (120/702)[Kremote: Counting objects:  18% (127/702)[Kremote: Counting objects:  19% (134/702)[Kremote: Counting objects:  20% (141/702)[Kremote: Counting objects:  21% (148/702)[Kremote: Counting objects:  22% (155/702)[Kremote: Counting objects:  23% (162/702)[Kremote: Counting objects:  24% (169/702)[Kremote: Counting objects:  25% (176/702)[Kremote: Counting objects:  26% (183/702)[Kremote: Counting objects:  27% (190/702)[Kremote: Counting objects:  28% (197/702)[Kremote: Counting objects:  29% (204/702)[Kremote: Counting objects:  30% (211/702)[Kremote: Counting objects:  31% (218/702)[Kremote: Counting objects:  32% (225/702)[Kremote: Counting objects:  33% (232/702)[Kremote: Counting objects:  34% (239/702)[Kremote: Counting objects:  35% (246/702)[Kremote: Counting objects:  36% (253/702)[Kremote: Counting objects:  37% (260/702)[Kremote: Counting objects:  38% (267/702)[Kremote: Counting objects:  39% (274/702)[Kremote: Counting objects:  40% (281/702)[Kremote: Counting objects:  41% (288/702)[Kremote: Counting objects:  42% (295/702)[Kremote: Counting objects:  43% (302/702)[Kremote: Counting objects:  44% (309/702)[Kremote: Counting objects:  45% (316/702)[Kremote: Counting objects:  46% (323/702)[Kremote: Counting objects:  47% (330/702)[Kremote: Counting objects:  48% (337/702)[Kremote: Counting objects:  49% (344/702)[Kremote: Counting objects:  50% (351/702)[Kremote: Counting objects:  51% (359/702)[Kremote: Counting objects:  52% (366/702)[Kremote: Counting objects:  53% (373/702)[Kremote: Counting objects:  54% (380/702)[Kremote: Counting objects:  55% (387/702)[Kremote: Counting objects:  56% (394/702)[Kremote: Counting objects:  57% (401/702)[Kremote: Counting objects:  58% (408/702)[Kremote: Counting objects:  59% (415/702)[Kremote: Counting objects:  60% (422/702)[Kremote: Counting objects:  61% (429/702)[Kremote: Counting objects:  62% (436/702)[Kremote: Counting objects:  63% (443/702)[Kremote: Counting objects:  64% (450/702)[Kremote: Counting objects:  65% (457/702)[Kremote: Counting objects:  66% (464/702)[Kremote: Counting objects:  67% (471/702)[Kremote: Counting objects:  68% (478/702)[Kremote: Counting objects:  69% (485/702)[Kremote: Counting objects:  70% (492/702)[Kremote: Counting objects:  71% (499/702)[Kremote: Counting objects:  72% (506/702)[Kremote: Counting objects:  73% (513/702)[Kremote: Counting objects:  74% (520/702)[Kremote: Counting objects:  75% (527/702)[Kremote: Counting objects:  76% (534/702)[Kremote: Counting objects:  77% (541/702)[Kremote: Counting objects:  78% (548/702)[Kremote: Counting objects:  79% (555/702)[Kremote: Counting objects:  80% (562/702)[Kremote: Counting objects:  81% (569/702)[Kremote: Counting objects:  82% (576/702)[Kremote: Counting objects:  83% (583/702)[Kremote: Counting objects:  84% (590/702)[Kremote: Counting objects:  85% (597/702)[Kremote: Counting objects:  86% (604/702)[Kremote: Counting objects:  87% (611/702)[Kremote: Counting objects:  88% (618/702)[Kremote: Counting objects:  89% (625/702)[Kremote: Counting objects:  90% (632/702)[Kremote: Counting objects:  91% (639/702)[Kremote: Counting objects:  92% (646/702)[Kremote: Counting objects:  93% (653/702)[Kremote: Counting objects:  94% (660/702)[Kremote: Counting objects:  95% (667/702)[Kremote: Counting objects:  96% (674/702)[Kremote: Counting objects:  97% (681/702)[Kremote: Counting objects:  98% (688/702)[Kremote: Counting objects:  99% (695/702)[Kremote: Counting objects: 100% (702/702)[Kremote: Counting objects: 100% (702/702), done.[K
-[1m[90m[DEBUG][39m[0m:   	remote: Compressing objects:   0% (1/287)[Kremote: Compressing objects:   1% (3/287)[Kremote: Compressing objects:   2% (6/287)[Kremote: Compressing objects:   3% (9/287)[Kremote: Compressing objects:   4% (12/287)[Kremote: Compressing objects:   5% (15/287)[Kremote: Compressing objects:   6% (18/287)[Kremote: Compressing objects:   7% (21/287)[Kremote: Compressing objects:   8% (23/287)[Kremote: Compressing objects:   9% (26/287)[Kremote: Compressing objects:  10% (29/287)[Kremote: Compressing objects:  11% (32/287)[Kremote: Compressing objects:  12% (35/287)[Kremote: Compressing objects:  13% (38/287)[Kremote: Compressing objects:  14% (41/287)[Kremote: Compressing objects:  15% (44/287)[Kremote: Compressing objects:  16% (46/287)[Kremote: Compressing objects:  17% (49/287)[Kremote: Compressing objects:  18% (52/287)[Kremote: Compressing objects:  19% (55/287)[Kremote: Compressing objects:  20% (58/287)[Kremote: Compressing objects:  21% (61/287)[Kremote: Compressing objects:  22% (64/287)[Kremote: Compressing objects:  23% (67/287)[Kremote: Compressing objects:  24% (69/287)[Kremote: Compressing objects:  25% (72/287)[Kremote: Compressing objects:  26% (75/287)[Kremote: Compressing objects:  27% (78/287)[Kremote: Compressing objects:  28% (81/287)[Kremote: Compressing objects:  29% (84/287)[Kremote: Compressing objects:  30% (87/287)[Kremote: Compressing objects:  31% (89/287)[Kremote: Compressing objects:  32% (92/287)[Kremote: Compressing objects:  33% (95/287)[Kremote: Compressing objects:  34% (98/287)[Kremote: Compressing objects:  35% (101/287)[Kremote: Compressing objects:  36% (104/287)[Kremote: Compressing objects:  37% (107/287)[Kremote: Compressing objects:  38% (110/287)[Kremote: Compressing objects:  39% (112/287)[Kremote: Compressing objects:  40% (115/287)[Kremote: Compressing objects:  41% (118/287)[Kremote: Compressing objects:  42% (121/287)[Kremote: Compressing objects:  43% (124/287)[Kremote: Compressing objects:  44% (127/287)[Kremote: Compressing objects:  45% (130/287)[Kremote: Compressing objects:  46% (133/287)[Kremote: Compressing objects:  47% (135/287)[Kremote: Compressing objects:  48% (138/287)[Kremote: Compressing objects:  49% (141/287)[Kremote: Compressing objects:  50% (144/287)[Kremote: Compressing objects:  51% (147/287)[Kremote: Compressing objects:  52% (150/287)[Kremote: Compressing objects:  53% (153/287)[Kremote: Compressing objects:  54% (155/287)[Kremote: Compressing objects:  55% (158/287)[Kremote: Compressing objects:  56% (161/287)[Kremote: Compressing objects:  57% (164/287)[Kremote: Compressing objects:  58% (167/287)[Kremote: Compressing objects:  59% (170/287)[Kremote: Compressing objects:  60% (173/287)[Kremote: Compressing objects:  61% (176/287)[Kremote: Compressing objects:  62% (178/287)[Kremote: Compressing objects:  63% (181/287)[Kremote: Compressing objects:  64% (184/287)[Kremote: Compressing objects:  65% (187/287)[Kremote: Compressing objects:  66% (190/287)[Kremote: Compressing objects:  67% (193/287)[Kremote: Compressing objects:  68% (196/287)[Kremote: Compressing objects:  69% (199/287)[Kremote: Compressing objects:  70% (201/287)[Kremote: Compressing objects:  71% (204/287)[Kremote: Compressing objects:  72% (207/287)[Kremote: Compressing objects:  73% (210/287)[Kremote: Compressing objects:  74% (213/287)[Kremote: Compressing objects:  75% (216/287)[Kremote: Compressing objects:  76% (219/287)[Kremote: Compressing objects:  77% (221/287)[Kremote: Compressing objects:  78% (224/287)[Kremote: Compressing objects:  79% (227/287)[Kremote: Compressing objects:  80% (230/287)[Kremote: Compressing objects:  81% (233/287)[Kremote: Compressing objects:  82% (236/287)[Kremote: Compressing objects:  83% (239/287)[Kremote: Compressing objects:  84% (242/287)[Kremote: Compressing objects:  85% (244/287)[Kremote: Compressing objects:  86% (247/287)[Kremote: Compressing objects:  87% (250/287)[Kremote: Compressing objects:  88% (253/287)[Kremote: Compressing objects:  89% (256/287)[Kremote: Compressing objects:  90% (259/287)[Kremote: Compressing objects:  91% (262/287)[Kremote: Compressing objects:  92% (265/287)[Kremote: Compressing objects:  93% (267/287)[Kremote: Compressing objects:  94% (270/287)[Kremote: Compressing objects:  95% (273/287)[Kremote: Compressing objects:  96% (276/287)[Kremote: Compressing objects:  97% (279/287)[Kremote: Compressing objects:  98% (282/287)[Kremote: Compressing objects:  99% (285/287)[Kremote: Compressing objects: 100% (287/287)[Kremote: Compressing objects: 100% (287/287), done.[K
